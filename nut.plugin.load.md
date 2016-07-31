@@ -1,6 +1,6 @@
 # Description
 ```lua
-success = nut.plugin.include(path[, name = “plugin”])
+success = nut.plugin.load(path[, name = “plugin”])
 ```
 This **shared** function is used to load a certain plugin at a given file/folder. The plugin is loaded as a file if the path ends with a _.lua_ extension. If the path ends with the _.dat_ extension, then the path is treated as a compressed plugin. Otherwise the path is treated as a folder. If loading a folder, the folder must have a _sh__\<name\>_.lua_ file inside.
 
