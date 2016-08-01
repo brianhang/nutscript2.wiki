@@ -1,4 +1,4 @@
-# nut.plugin
+# Description
 This module handles the loading of [[plugins|Plugins]], which act like small add-ons that are loaded by the framework. Plugins should be the main way of adding features to any gamemode you create using the NutScript API. It makes it very easy to add/remove features without making changes to any schema or the framework itself.
 
 # Fields
