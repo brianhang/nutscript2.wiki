@@ -10,6 +10,7 @@ Since there are different types of databases and different modules for accessing
 |---|---|
 |`database`|Which database to use within a connection.|
 |`hostname`|The location of a database connection.|
+|`module`|Which implementation for the `nut.db` functions will be used.|
 |`modules`|A list of different implementations for the `nut.db` functions.|
 |`object`|A connection object for accessing a connection to a database.|
 |`password`|The corresponding password for the username.|
