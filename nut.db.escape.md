@@ -1,6 +1,6 @@
 # Description
 ```lua
-nut.db.escape(value)
+escaped = nut.db.escape(value)
 ```
 This **server** function converts the given value into a string and then replaces special characters so it can be used with an SQL query.
 
