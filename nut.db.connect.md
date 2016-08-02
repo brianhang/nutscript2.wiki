@@ -8,11 +8,16 @@ This **server** function starts a connection to a database. If `nut.db.connect` 
 |Name|Description|
 |---|---|
 |`sqlModule`|Which implementation will be used for `nut.db` functions.|
-|`callback`|A function that is called after a connection is made. NutScript passes a boolean `success` for whether or not the connection was successful.|
+|`callback`|A _optional_ function that is called after a connection is made. NutScript passes a boolean `success` for whether or not the connection was successful.|
 
 # Side Effects
 * The `nut.db` function implementations are changed the corresponding given module's functions.
 * A connection may be established to a database.
+
+# Errors
+* `sqlModule` is not a table
+* `sqlModule` does not have the following keys: `connect`, `query`, or `escape`
+* The values for the keys are not functions
 
 # Example
 ```lua
