@@ -19,6 +19,7 @@ Since there are different types of databases and different modules for accessing
 |Name|Description|
 |---|---|
 |[[nut.db.connect]]|Connects to a database.|
+|[[nut.db.delete]]|Deletes rows within the given table under given conditions.|
 |[[nut.db.escape]]|Makes a string safer for queries.|
 |[[nut.db.getError]]|Returns the last error message.|
 |[[nut.db.getInsertID]]|Returns the index of the last inserted row.|
@@ -26,7 +27,6 @@ Since there are different types of databases and different modules for accessing
 |[[nut.db.query]]|Does a raw query to the database.|
 |[[nut.db.select]]|Selects given fields in the given table.|
 |[[nut.db.update]]|Updates certain values in the given table.|
-|[[nut.db.delete]]|Deletes rows within the given table under given conditions.|
 
 # Notes
 * NutScript should automatically create any needed tables within the database for you.
