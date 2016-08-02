@@ -18,6 +18,10 @@ When loading, a temporary, global table called `PLUGIN` (or whatever name is in 
 * The [[PluginLoaded|Hooks-PluginLoaded]] hook is called after the plugin has been loaded.
 * The [[PluginShouldLoad|Hooks-PluginShouldLoad]] hook is called before the plugin is loaded.
 
+# Errors
+* `path` is not a string
+* `name` is not a string
+
 # Returns
 |Name|Description|
 |---|---|
