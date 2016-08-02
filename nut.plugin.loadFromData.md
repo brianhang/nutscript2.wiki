@@ -13,6 +13,10 @@ This **shared** function fills the given `plugin` table with the stored informat
 # Side Effects
 * The `plugin` table content is changed.
 
+# Errors
+* `data` is not a string
+* `plugin` is not a table
+
 # Returns
 |Name|Description|
 |---|---|
