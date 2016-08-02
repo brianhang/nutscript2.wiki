@@ -12,7 +12,8 @@ This **server** function starts a connection to a database. If `nut.db.connect` 
 
 # Side Effects
 * The `nut.db` function implementations are changed the corresponding given module's functions.
-* A connection may be established to a database.
+* `nut.db.object` may be changed
+* A connection is established to a database.
 
 # Errors
 * `sqlModule` is not a table
