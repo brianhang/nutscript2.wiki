@@ -7,7 +7,10 @@ This **server** function is used to convert a folder plugin into an LZMA compres
 # Parameters
 |Name|Description|
 |---|---|
-|`path`|The path to where the plugin folder is located.|
+|`path`|The string path to where the plugin folder is located.|
+
+# Errors
+* `path` is not a string
 
 # Returns
 |Name|Description|
