@@ -30,3 +30,4 @@ Since there are different types of databases and different modules for accessing
 
 # Notes
 * NutScript should automatically create any needed tables within the database for you.
+* The following modules are implemented by default: `nut.db.modules.mysqloo`, `nut.db.modules.tmysql4`, and `nut.db.modules.sqlite`.
