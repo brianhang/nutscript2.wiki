@@ -15,3 +15,4 @@ This **shared** function adds the given plugin to the `nut.plugins` list with it
 
 # Side Effects
 * The plugin is added to the `nut.plugins` table.
+* The [[PluginRegistered|Hooks-PluginRegistered]] hook is called.
