@@ -9,7 +9,7 @@ This **server** function inserts a new row in the `tableName` table. The keys of
 |---|---|
 |`tableName`|Which table `data` is inserted into.|
 |`data`|The values that will be inserted.|
-|`callback`|An optional function that is called after the query is finished. The parameters for the function is a boolean success for if the query was successful. If successful, then the second parameter is a table result with the results of the query. Otherwise, result is a string containing the query error message.|
+|`callback`|An optional function that is called after the insertion is finished. The only parameter is `result`, which is the result of the insertion. If `result` is `nil`, then an error occurred.|
 
 # Side Effects
 * A row is inserted into the database.
