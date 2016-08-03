@@ -11,7 +11,7 @@ This **server** function sets whether or not the given plugin will be disabled i
 
 # Side Effects
 * The disabled plugins table within the database is altered if the plugin state was changed.
-* The [[PluginDisabled|Hooks-PluginDisabled]] hook is called.
+* The [[PluginDisabled|Hooks-PluginDisabled]] hook is called **shared**.
 
 # Returns
 |Name|Description|
