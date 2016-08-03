@@ -6,3 +6,4 @@ This **shared** function determines which plugins have been disabled and loads a
 
 # Side Effects
 * Plugins that are enabled are loaded.
+* The [[PluginInitialized|Hooks-PluginInitialized]] hook is called after all plugins are initialized.
