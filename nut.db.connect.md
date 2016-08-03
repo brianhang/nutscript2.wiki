@@ -19,6 +19,7 @@ This **server** function starts a connection to a database. If `nut.db.connect` 
 * `sqlModule` is not a table
 * `sqlModule` does not have the any following keys: `connect`, `query`, and `escape`
 * The values for the keys are not functions
+* The [[DatabaseConnect|Hooks-DatabaseConnect]] hook is called.
 
 # Example
 ```lua
