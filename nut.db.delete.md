@@ -10,7 +10,7 @@ This **server** function removes rows within `tableName` that fit the given `con
 |`tableName`|The table to delete rows from.|
 |`condition`|A string for under which condition a row should be deleted.|
 |`limit`|The limit for the number of rows that can be deleted.|
-|`callback`|An _optional_ function that is called after the query is finished. The parameters for the function is a boolean `success` for if the query was successful. If successful, then the second parameter is a table `result` with the results of the query. Otherwise, `result` is a string containing the query error message.|
+|`callback`|An _optional_ function that is called after the delete query is finished. The only parameter is `result` which is the result of the deletion. If `result` is `nil`, then an error occurred.|
 
 # Side Effects
 * Rows are deleted from the database.
