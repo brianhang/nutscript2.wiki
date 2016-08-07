@@ -8,7 +8,6 @@ The features of the NutScript API is separated into modules. These modules perfo
 |-------------|-------------|
 |[[nut.char]]|A system for storing roleplay information for players.|
 |[[nut.chat]]|A system for having different modes of communication.|
-|[[nut.config]]|A system for setting up configurations for servers.|
 |[[nut.currency]]|A system that allows for currency for characters.|
 |[[nut.data]]|Provides an easy way store and access arbitrary data for a server.|
 |[[nut.db]]|Provides access to a database for accessing and storing data.|
