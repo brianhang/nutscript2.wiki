@@ -1,0 +1,22 @@
+# Description
+The currency system is used to allow characters to have money.
+
+# Fields
+|Name|Description|
+|---|---|
+|`plural`|The plural name for the currency being used.|
+|`symbol`|The symbol for the currency.|
+|`singular`|The singular name for the currency being used.|
+
+# Functions
+|Name|Description|
+|---|---|
+|[[nut.currency.spawn]]|Creates a money entity that contains a given amount of money.|
+|[[nut.currency.toString]]|Returns the string representation for a certain amount of money.|
+
+# Extensions
+|Name|Description|
+|---|---|
+|[[Character:giveMoney]]|Gives a character a given amount of money.|
+|[[Character:setMoney]]|Sets a character's money to a given amount.]]
+|[[Character:takeMoney]]|Takes a certain amount of money from a character.]]
