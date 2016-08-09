@@ -8,11 +8,12 @@ This **server** function uses the given character information to insert a new ch
 |Name|Description|
 |---|---|
 |`info`|A `table` of information about the player. The keys should correspond to character variables set up with [[nut.char.registerVar]].|
-|`callback`|A `function` that runs once the character is made. The only parameter for the callback is the new [[Character|Objects-Character]] object.|
+|`callback`|An _optional_ `function` that runs once the character is made. The only parameter for the callback is the new [[Character|Objects-Character]] object.|
 
 # Side Effects
 * A character is inserted into the database.
 * A [[Character|Objects-Character]] object is made with the given information.
+* The made [[Character|Objects-Character]] object is stored in `nut.char.list`.
 
 # Errors
 * `info` is not a `table`
