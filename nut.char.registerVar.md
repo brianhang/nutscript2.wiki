@@ -14,4 +14,4 @@ This **shared** function adds a variable for a character. Character variables ca
 * The [[Character|Objects-Character]] metatable is modified.
 
 # Errors
-* `properties` is not a table
+* `properties` is not a `table`
