@@ -9,13 +9,16 @@ This library provides functions to load items and empty implementations for inve
 # Functions
 |Name|Description|
 |---|---|
-|[[nut.item.register]]|Loads a job from a given path to a file.|
+|[[nut.item.load]]|Loads an item from a given file.|
+|[[nut.item.loadFromDir]]|Loads all items within a directory.|
+|[[nut.item.register]]|Adds a `table` to the list of available items.|
 
 # Extensions
 |Name|Description|
 |---|---|
-|[[Character:giveItem]]|Gives a character a given amount of money.|
-|[[Character:takeItem]]|Returns which job the player belongs to.|
+|[[Character:getInv]]|Returns an [[Inventory|Objects-Inventory]] object that belongs to the character.|
+|[[Inventory:add]]|Adds an item to the inventory.|
+|[[Inventory:remove]]|Removes an item from the inventory.|
 
 # Notes
 * The empty implementations will error unless overwritten.
