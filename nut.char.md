@@ -4,7 +4,7 @@ The character library creates functions that make it easy to store roleplay rela
 # Fields
 |Name|Description|
 |---|---|
-|`instances`|A list of all loaded character objects.|
+|`list`|A list of all loaded character objects.|
 |`vars`|A list of all character variables and their properties.|
 
 # Functions
