@@ -1,0 +1,31 @@
+# Description
+```lua
+valid = nut.char.validateInfo(info)
+```
+This **shared** function checks the validity of all the values within `info`.
+
+# Parameters
+|Name|Description|
+|---|---|
+|`info`|The `table` of character information to check.|
+
+# Returns
+|Name|Description|
+|---|---|
+|`valid`|Whether or not the values are valid.|
+
+# Example
+```lua
+-- Create a function that creates characters with checking for realistic values.
+function createCharacter(info)
+    -- Make sure this character has legitimate values.
+    if (nut.char.validateInfo(info)) then
+        -- Create the character.
+        nut.char.create(info, function(character)
+            print("Created character #"..character:getID())
+        end)
+    else
+        print("Can't make this character!")
+    end
+end
+```
