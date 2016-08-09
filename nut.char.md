@@ -15,5 +15,4 @@ The character library creates functions that make it easy to store roleplay rela
 |[[nut.char.load]]|Loads a character from the database into an instance.|
 |[[nut.char.new]]|Creates a new character object.|
 |[[nut.char.registerVar]]|Adds a new character variable.|
-|[[nut.char.restore]]|Loads character information from the database from a given index.|
 |[[nut.char.validateInfo]]|Checks for the validity of all given character information.|
