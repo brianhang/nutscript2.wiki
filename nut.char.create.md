@@ -2,7 +2,7 @@
 ```lua
 success, reason = nut.char.create(info, callback)
 ```
-This **server** function uses the given character information to insert a new character into the database and create a [[Character|Objects-Character]] object that can be used afterwards. This function also validates the information given.
+This **server** function uses the given character information to insert a new character into the database and create a [[Character|Objects-Character]] object that can be used afterwards.
 
 # Parameters
 |Name|Description|
@@ -18,12 +18,6 @@ This **server** function uses the given character information to insert a new ch
 # Errors
 * `info` is not a `table`
 * `info` contains a character variable that has not been set up with [[nut.char.registerVar]]
-
-# Returns
-|Name|Description|
-|---|---|
-|`success`|A `boolean` for whether or not the character was created.|
-|`reason`|If `success` is `false`, then this is a `string` containing the reason for no success.|
 
 # Example
 ```lua
