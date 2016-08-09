@@ -9,7 +9,7 @@ The character library creates functions that make it easy to store roleplay rela
 # Functions
 |Name|Description|
 |---|---|
-|[[nut.char.create]]|Creates a new character instance and stores it in the database.]]
+|[[nut.char.create]]|Creates a new character instance and stores it in the database.|
 |[[nut.char.insert]]|Inserts a character to the database with given details.|
 |[[nut.char.load]]|Loads a character from the database into an instance.|
 |[[nut.char.new]]|Creates a new character object.|
