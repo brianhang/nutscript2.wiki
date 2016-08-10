@@ -7,7 +7,7 @@ This **shared** function retrieves the [[Inventory|Objects-Inventory]] object fo
 # Parameters
 |Name|Description|
 |---|---|
-|`...`|Arguments depend on the implementation.|
+|`...`|The parameter(s) depend on the implementation.|
 
 # Returns
 |Name|Description|
