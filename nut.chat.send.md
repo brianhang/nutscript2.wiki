@@ -1,18 +1,20 @@
 # Description
 ```lua
-nut.chat.send(speaker, mode, text)
+nut.chat.send(speaker, mode, message)
 ```
 This **server** function sends a chat message with the given mode to the appropriate recipients.
 
 # Parameters
 |Name|Description|
 |---|---|
-|`mode`|A `string` that is used to identify the chat mode.|
-|`info`|A `table` of properties for the chat mode. See [[ChatModeStruct]].|
-
-# Errors
-* `info` is not a `table`
+|`speaker`|The player that is talking.|
+|`mode`|The `string` identifier for the type of chat message being sent.|
+|`message`|The message to send.|
 
 # Example
 ```lua
+-- Makes a random person yell.
+local randomPlayer = table.Random(player.GetAll())
+
+nut.chat.send(randomPlayer, "y", "I am yelling!")
 ```
