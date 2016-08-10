@@ -19,6 +19,12 @@ This **server** function uses the given character information to insert a new ch
 * `info` is not a `table`
 * `info` contains a character variable that has not been set up with [[nut.char.registerVar]]
 
+# Returns
+|Name|Description|
+|---|---|
+|`success`|A `boolean` for whether or not the character is valid.|
+|`reason`|If `success` is `false`, this is the `string` containing the reason why.|
+
 # Example
 ```lua
 -- Some variables for the character.
