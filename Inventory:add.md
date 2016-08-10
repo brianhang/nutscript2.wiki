@@ -1,6 +1,6 @@
 # Description
 ```lua
-.... = Inventory:add(...)
+... = Inventory:add(...)
 ```
 This **server** function adds an item into the given inventory.
 
