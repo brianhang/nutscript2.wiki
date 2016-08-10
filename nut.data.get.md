@@ -1,0 +1,24 @@
+# Description
+```lua
+value = nut.data.get(key, default)
+```
+This **shared** function returns the last set data value for the given `key`. If the key could not be found, then `default` is returned instead.
+
+# Parameters
+|Name|Description|
+|---|---|
+|`key`|The identifier for the data value.|
+|`default`|The value to return if the data value could not be found.|
+
+# Side Effects
+* The data file may be read from disk.
+
+# Returns
+|Name|Description|
+|---|---|
+|`value`|The last set value if found, otherwise `default` is returned.|
+
+# Example
+```lua
+print("foo was set to "..nut.data.get("foo", "nothing")..".")
+```
