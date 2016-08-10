@@ -7,7 +7,7 @@ This **server** function adds an item into the given inventory.
 # Parameters
 |Name|Description|
 |---|---|
-|`...`|The parameters depend on the implementation.|
+|`...`|The parameter(s) depend on the implementation.|
 
 # Side Effects
 * The inventory is modified.
