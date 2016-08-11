@@ -30,9 +30,6 @@ This library is a collection of useful functions that are not provided with Garr
 |[[Player:getItemDropPos]]|Returns a position for dropping things in front of a player.|
 |[[Player:isStuck]]|Returns whether or not a player is stuck in something.|
 |[[Player:isRunning]]|Returns whether or not a player is running.|
-|[[Player:requestString]]|Opens a menu that a player can input text in.|
-|[[Player:setAction]]|Starts a timed action and notifies the client of the action.|
-|[[Player:setRagdolled]]|Sets whether or not a player is turned into a ragdoll.|
 
 # Notes
 * This adds the [[ScreenResolutionChanged|Hooks-ScreenResolutionChanged]] hook that is called when the screen resolution has been changed.
