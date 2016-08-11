@@ -19,5 +19,11 @@ Libraries are groups of related functions that provide a specific functionality.
 # Objects
 NutScript provides some [[objects|Objects]] that are used around the framework to make life easier by keeping related data together. You may be familiar with objects in Garry's Mod through stuff such as entities or weapons. To understand why we have objects, it is because of [object oriented programming](http://searchsoa.techtarget.com/definition/object-oriented-programming)!
 
+|Name|Description|
+|---|---|
+|[[Character|Objects-Character]]|Characters are profiles within a roleplay gamemode. This stores information such as money, name, model, etc...|
+|[[Item|Objects-Item]]|Items are objects that are stored in inventories and can be used to do certain actions.|
+|[[Inventory|Objects-Inventory]]|Inventories are containers for items that belong to characters.|
+
 # Hooks
 In order to allow further customization, [[hooks|Hooks]] are used. Hooks allow for your own code to be ran when something happens in a clean way, rather than changing the framework itself. You should not need to change the framework code as it may change in the future so your work could be lost.
