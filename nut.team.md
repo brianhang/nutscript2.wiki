@@ -11,8 +11,8 @@ Team (or factions, jobs, etc...) are an essential part of a roleplay gamemode. N
 |Name|Description|
 |---|---|
 |[[nut.team.load]]|Loads a team from a given path to a file.|
-|[[nut.team.loadClasses]]|Loads classes for teams from a file.|
-|[[nut.team.loadFromDir]]|Loads all teams within a given directory.|
+|[[nut.team.loadClass]]|Loads a class for a team from a file.|
+|[[nut.team.loadFromDir]]|Loads all teams and classes within the specified directories.|
 |[[nut.team.register]]|Stores a `table` containing team information.|
 |[[nut.team.registerClass]]|Stores a `table` containing class information.|
 
