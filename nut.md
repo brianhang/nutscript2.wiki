@@ -12,7 +12,7 @@ Libraries are groups of related functions that provide a specific functionality.
 |[[nut.data]]|Provides an easy way store and access arbitrary data for a server.|
 |[[nut.db]]|Provides access to a database for accessing and storing data.|
 |[[nut.item]]|Provides an interface for an inventory/item system and handles loading items.|
-|[[nut.job]]|A system for having characters separated into certain jobs.|
+|[[nut.team]]|A system for having characters separated into certain teams.|
 |[[nut.plugin]]|Handles the loading and use of [[plugins|Plugins]]|
 |[[nut.util]]|Provides some utility functions.|
 
