@@ -8,7 +8,7 @@ This **shared** function plays given sounds one by one from a given entity.
 |Name|Description|
 |---|---|
 |`entity`|The `Entity` to emit sounds from.|
-|`sounds`|A `table` of `string` sounds to emit.|
+|`sounds`|A `table` of `string` or `table` sounds to emit.|
 |`delay`|The _optional_ delay for playing the sounds. By default, the delay is `0`.|
 |`spacing`|The _optional_ delay between each sound. By default, the delay is `0.1`.|
 |`volume`|An _optional_ `number` for how loud the sound is.|
