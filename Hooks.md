@@ -8,6 +8,7 @@
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
+* [[DatabaseConnectionFailed|Hooks-DatabaseConnectionFailed]]
 * [[DataSet|Hooks-DataSet]]
 * [[DoorBlasted|Hooks-DoorBlasted]]
 
