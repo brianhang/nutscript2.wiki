@@ -14,6 +14,7 @@ This **server** function makes a door appear as if it has been knocked off its h
 # Side Effects
 * The door is hidden and can no longer be interacted with.
 * A fake door is made to make it appear as if the door fell down.
+* The [[DoorBlasted|Hooks-DoorBlasted]] hook is called after the door has been blasted off its hinges.
 
 # Returns
 |Name|Description|
