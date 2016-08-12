@@ -13,7 +13,7 @@ This **shared** function determines which players can hear a chat message being 
 |`context`|An _optional_ `table` of variables that affect the chat message.|
 
 # Side Effects
-* The [[ChatGetRecipients|Hooks-ChatGetRecipients]] hook is called to get additional chat recipients.
+* The [[IsChatRecipient|Hooks-IsChatRecipient]] hook is called for each player to change the recipient status.
 
 # Errors
 * `speaker` is not an `Entity`
