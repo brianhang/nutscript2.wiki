@@ -1,6 +1,6 @@
 # Description
 ```lua
-success, reason = nut.char.create(info, callback)
+success, reason = nut.char.create(info, callback, context)
 ```
 This **server** function uses the given character information to insert a new character into the database and create a [[Character|Objects-Character]] object that can be used afterwards.
 
@@ -9,6 +9,7 @@ This **server** function uses the given character information to insert a new ch
 |---|---|
 |`info`|A `table` of information about the player. The keys should correspond to character variables set up with [[nut.char.registerVar]].|
 |`callback`|An _optional_ `function` that runs once the character is made. The only parameter for the callback is the new [[Character|Objects-Character]] object.|
+|`context`|An _optional_ `table` to provide some arbitrary information for character creation. This is passed along to the hooks mentioned below.|
 
 # Side Effects
 * A character is inserted into the database.
