@@ -5,6 +5,7 @@
 * [[CharacterCreated|Hooks-CharacterCreated]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
 * [[CharacterTeamChanged|Hooks-CharacterTeamChanged]]
+* [[CharacterVarChanged|Hooks-CharacterVarChanged]]
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
