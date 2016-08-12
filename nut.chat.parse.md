@@ -12,6 +12,7 @@ This **shared** function determines which chat mode will be used (which can then
 
 # Errors
 * `message` is not a `string`
+* The [[ChatAdjustContext|Hooks-ChatAdjustContext]] hook is called to modify `context`.
 
 # Returns
 |Name|Description|
