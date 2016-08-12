@@ -12,6 +12,9 @@ This **shared** function determines which players can hear a chat message being 
 |`message`|The message is being sent.|
 |`context`|An _optional_ `table` of variables that affect the chat message.|
 
+# Side Effects
+* The [[ChatGetRecipients|Hooks-ChatGetRecipients]] hook is called to get additional chat recipients.
+
 # Errors
 * `speaker` is not an `Entity`
 
