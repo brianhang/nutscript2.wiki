@@ -1,10 +1,8 @@
 # Hook List
 ## Server
 * [[CharacterAdjustInfo|Hooks-CharacterAdjustInfo]]
-* [[CharacterClassChanged|Hooks-CharacterClassChanged]]
 * [[CharacterCreated|Hooks-CharacterCreated]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
-* [[CharacterTeamChanged|Hooks-CharacterTeamChanged]]
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
