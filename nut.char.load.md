@@ -13,6 +13,7 @@ This **server** function loads a character from the database from a given charac
 # Side Effects
 * The database is queried for the desired character.
 * The `nut.char.list` table is updated.
+* The [[CharacterLoaded|Hooks-CharacterLoaded]] hook is called right before `callback` is ran.
 
 # Errors
 * If `id` is not a `number`
