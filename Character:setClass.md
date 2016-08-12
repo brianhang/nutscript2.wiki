@@ -11,6 +11,7 @@ This **server** function sets the character's class to the one that corresponds 
 
 # Side Effects
 * The character's class is changed.
+* The [[CharacterClassChanged|Hooks-CharacterClassChanged]] hook is called after the class has been changed.
 
 # Errors
 * `classID` is not a `number`
