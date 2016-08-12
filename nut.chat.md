@@ -10,6 +10,6 @@ The chatbox is an important part of roleplay gamemodes. However, normal chatting
 |Name|Description|
 |---|---|
 |[[nut.chat.getRecipients]]|Returns a list of people who can hear a certain chat message.|
-|[[nut.chat.parse]]|Finds the appropriate mode for a given chat message.]]
-|[[nut.chat.register]]|Adds a new chat mode with given properties.]]
-|[[nut.chat.send]]|Sends a chat message with a given mode.]]
+|[[nut.chat.parse]]|Finds the appropriate mode for a given chat message.|
+|[[nut.chat.register]]|Adds a new chat mode with given properties.|
+|[[nut.chat.send]]|Sends a chat message with a given mode.|
