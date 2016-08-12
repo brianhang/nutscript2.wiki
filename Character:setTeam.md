@@ -12,7 +12,7 @@ This **server** function sets the character's team to the given team.
 # Side Effects
 * The character's team is changed.
 * The player's team is changed.
-
+* The [[CharacterTeamChanged|Hooks-CharacterTeamChanged]] hook is called after the team has been changed.
 # Errors
 * `teamID` is not a `number`
 
