@@ -1,19 +1,23 @@
 # Hook List
 ## Server
 * [[CharacterAdjustInfo|Hooks-CharacterAdjustInfo]]
+* [[CharacterClassChanged|Hooks-CharacterClassChanged]]
 * [[CharacterCreated|Hooks-CharacterCreated]]
-* [[CharacterDeleted|Hooks-CharacterDeleted]]
-* [[CharacterLoaded|Hooks-CharacterLoaded]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
-* [[CharacterValidateInfo|Hooks-CharacterValidateInfo]]
+* [[CharacterTeamChanged|Hooks-CharacterTeamChanged]]
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
+* [[DoorBlasted|Hooks-DoorBlasted]]
 
 ## Client
-*
+* [[ChatMessageReceived|Hooks-ChatMessageReceived]]
+* [[ScreenResolutionChanged|Hooks-ScreenResolutionChanged]]
 
 ## Shared
+* [[CharacterDeleted|Hooks-CharacterDeleted]]
+* [[CharacterLoaded|Hooks-CharacterLoaded]]
+* [[CharacterValidateInfo|Hooks-CharacterValidateInfo]]
 * [[IsChatRecipient|Hooks-IsChatRecipient]]
 * [[PluginDisabled|Hooks-PluginDisabled]]
 * [[PluginInitialized|Hooks-PluginInitialized]]
