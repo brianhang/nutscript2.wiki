@@ -12,6 +12,7 @@ This **shared** function sets a variable that is persistently stored, so it can 
 
 # Side Effects
 * The data stored on disk is modified.
+* The [[DataSet|Hooks-DataSet]] hook is called.
 
 # Example
 ```lua
