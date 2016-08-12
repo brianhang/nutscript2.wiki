@@ -21,6 +21,8 @@
 * [[CharacterLoaded|Hooks-CharacterLoaded]]
 * [[CharacterValidateInfo|Hooks-CharacterValidateInfo]]
 * [[CharacterVarChanged|Hooks-CharacterVarChanged]]
+* [[ChatAdjustContext|Hooks-ChatAdjustContext]]
+* [[ChatAdjustMode|Hooks-ChatAdjustMode]]
 * [[IsChatRecipient|Hooks-IsChatRecipient]]
 * [[PluginDisabled|Hooks-PluginDisabled]]
 * [[PluginInitialized|Hooks-PluginInitialized]]
