@@ -1,6 +1,6 @@
 # Description
 ```lua
-valid = nut.char.validateInfo(info)
+valid, fault = nut.char.validateInfo(info)
 ```
 This **shared** function checks the validity of all the values within `info`.
 
@@ -16,6 +16,7 @@ This **shared** function checks the validity of all the values within `info`.
 |Name|Description|
 |---|---|
 |`valid`|Whether or not the values are valid.|
+|`fault`|A `string` containing the reason why `info` is not valid.|
 
 # Example
 ```lua
