@@ -8,6 +8,7 @@
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
+* [[DataSet|Hooks-DataSet]]
 * [[DoorBlasted|Hooks-DoorBlasted]]
 
 ## Client
