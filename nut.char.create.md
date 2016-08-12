@@ -14,6 +14,9 @@ This **server** function uses the given character information to insert a new ch
 * A character is inserted into the database.
 * A [[Character|Objects-Character]] object is made with the given information.
 * The made [[Character|Objects-Character]] object is stored in `nut.char.list`.
+* The [[CharacterPreCreate|Hooks-CharacterPreCreate]] hook is called first.
+* The [[CharacterAdjustInfo|Hooks-CharacterAdjustInfo]] hook is called to change `info`.
+* The [[CharacterCreated|Hooks-CharacterCreated]] hook is called after the character has been created.
 
 # Errors
 * `info` is not a `table`
