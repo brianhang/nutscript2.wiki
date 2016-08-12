@@ -9,6 +9,9 @@ This **shared** function checks the validity of all the values within `info`.
 |---|---|
 |`info`|The `table` of character information to check.|
 
+# Side Effects
+* The [[CharacterValidateInfo|Hooks-CharacterValidateInfo]] hook is called to have custom validation done first.
+
 # Returns
 |Name|Description|
 |---|---|
