@@ -14,6 +14,7 @@ This **server** function sends a chat message with the given mode to the appropr
 # Side Effects
 * The [[ChatMessageAdjust|Hooks-ChatMessageAdjust]] hook is called to change the chat message.
 * The [[ChatMessageSent|Hooks-ChatMessageSent]] hook is called after the player sent a chat message.
+
 # Example
 ```lua
 -- Makes a random person yell.
