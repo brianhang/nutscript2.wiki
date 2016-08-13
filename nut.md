@@ -2,7 +2,7 @@
 The NutScript 2 framework will provide a table called `nut` which holds all of the information for the framework in one place so everything is organized.
 
 # Libraries
-Libraries are groups of related functions that provide a specific functionality.
+Libraries are groups of related functions that provide a specific functionality. By default, NutScript provides some basic libraries that should get you started on your roleplay gamemode.
 
 |Name|Description|
 |-------------|-------------|
