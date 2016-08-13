@@ -1,21 +1,31 @@
 # Description
 The `Character` object is used to keep roleplay information together for a player. Roleplay information includes things such as a name, description, model, and money. The `Character` object can be extended with [[nut.char.registerVar]] to hold extra information that your gamemode might need.
 
-# Fields
-|Name|Description|
-|---|---|
-|`owner`|The 64-bit SteamID for the player who owns the character.|
-|`vars`|A `table` containing character variables that were set up by [[nut.char.registerVar]].|
-
 # Functions
 |Name|Description|
 |---|---|
-|[[Character:ban]]||
-|[[Character:delete]]||
-|[[Character:kick]]||
-|[[Character:save]]||
-|[[Character:setClass]]||
-|[[Character:setData]]||
-|[[Character:setName]]||
-|[[Character:setTeam]]||
-|[[Character:]]||
+|[[Character:ban]]|Prevents a player from using a character for a given amount of time.|
+|[[Character:delete]]|Permanently removes the character from existence.|
+|[[Character:getClass]]|Returns the character's class within a team.|
+|[[Character:getData]]|Returns a data value for the character.|
+|[[Character:getDesc]]|Returns the physical description of a player.|
+|[[Character:getInv]]|Returns an [[Inventory|Objects-Inventory]] object that belongs to the character.|
+|[[Character:getModel]]|Returns the model of a character.|
+|[[Character:getName]]|Returns the character's name.|
+|[[Character:getOwner]]|Returns which 64-bit SteamID owns this character.|
+|[[Character:getPlayer]]|Returns the `Player` that owns the character.|
+|[[Character:getTeam]]|Returns which team the character belongs to.|
+|[[Character:getVar]]|Returns a temporary variable for the character.|
+|[[Character:kick]]|"Ejects" a player from this character.|
+|[[Character:save]]|Saves the character data to the database.|
+|[[Character:setClass]]|Sets the character's class within a team.|
+|[[Character:setData]]|Sets a persistent data value for the character.|
+|[[Character:setDesc]]|Sets the character's physical description.|
+|[[Character:setInv]]|Sets the [[Inventory|Objects-Inventory]] object that the character owns.|
+|[[Character:setModel]]|Sets the character's player model.|
+|[[Character:setName]]|Sets the name of the character.|
+|[[Character:setOwner]]|Sets which player owns this character.|
+|[[Character:setTeam]]|Sets the character's team.|
+|[[Character:setup]]|Sets up the player's appear to reflect the character's.|
+|[[Character:setVar]]|Sets a temporary variable for the character.|
+|[[Character:sync]]|Networks the character information to client(s).|
