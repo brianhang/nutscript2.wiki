@@ -5,7 +5,6 @@ The inventory is a container for [[Item|Objects-Item]] objects. Inventories belo
 The fields for this object is dependent on the implementation being used.
 
 # Functions
-
 |Name|Description|
 |---|---|
 |[[Inventory:add]]|Adds an item to the inventory.|
@@ -14,3 +13,6 @@ The fields for this object is dependent on the implementation being used.
 |[[Inventory:remove]]|Removes an item to the inventory.|
 |[[Inventory:setOwner]]|Sets which character owns this inventory.|
 |[[Inventory:sync]]|Synchronizes which items the inventory contains to client(s).|
+
+# Notes
+* The default implementation makes the [[Inventory]] seem more of an interface since functions that not have been overwritten will error.
