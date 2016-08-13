@@ -30,6 +30,7 @@ The `Character` object is used to keep roleplay information together for a playe
 |[[Character:setup]]|Sets up the player's appear to reflect the character's.|
 |[[Character:setVar]]|Sets a temporary variable for the character.|
 |[[Character:sync]]|Networks the character information to client(s).|
+|[[Character:unban]]|Removes the banned status of the character.|
 
 # Notes
 * The fields for the `Character` metatable are dynamically set with [[nut.char.registerVar]] so they are not listed.
