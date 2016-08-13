@@ -9,6 +9,7 @@ The `Character` object is used to keep roleplay information together for a playe
 |[[Character:getClass]]|Returns the character's class within a team.|
 |[[Character:getData]]|Returns a data value for the character.|
 |[[Character:getDesc]]|Returns the physical description of a player.|
+|[[Character:getID]]|Returns the numeric ID for this character.|
 |[[Character:getInv]]|Returns an [[Inventory|Objects-Inventory]] object that belongs to the character.|
 |[[Character:getModel]]|Returns the model of a character.|
 |[[Character:getName]]|Returns the character's name.|
