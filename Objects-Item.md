@@ -11,4 +11,8 @@ Items are things that belong to players and give a certain ability or do somethi
 The other required fields may vary depending on the type of inventory system being used.
 
 # Functions
-This depends on the implementation of an inventory system since the usage means items can vary a lot.
+|Name|Description|
+|---|---|
+|[[Item:delete]]|Deletes an item from existence.|
+
+Additional functions depend on the implementation of an inventory system since the usage means items can vary a lot.
