@@ -2,7 +2,7 @@
 ```lua
 nut.util.includeDir(directory, state, relative)
 ```
-This **shared** function includes all Lua files within a given directory with automatic handling of state using a file's name. Note that `directory` is relative to the gamemode's folder.
+This **shared** function includes all Lua files within a given directory with automatic handling of state using a file's name. Note that `directory` is relative to the gamemode's folder. Note that `directory` must _not_ have a trailing slash.
 
 # Parameters
 |Name|Description|
