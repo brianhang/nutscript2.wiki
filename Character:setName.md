@@ -5,7 +5,8 @@ Character:setName(newName)
 This **server** function changes the name of the character.
 
 # Parameters
-|Name|Description||---|---|
+|Name|Description|
+|---|---|
 |`newName`|A `string` containing the character's new name.|
 
 # Side Effects
