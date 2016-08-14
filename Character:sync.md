@@ -1,0 +1,16 @@
+# Description
+```lua
+Character:sync(client)
+```
+This **server** function sets up a `Player` to represent the character. This includes features such as player model, player skin, etc...
+
+# Parameters
+|Name|Description|
+|---|---|
+|`client`|The `Player` to set up.|
+
+# Side Effects
+* The given `client` is affected.
+
+# Errors
+* `client` is not a valid `Player`
