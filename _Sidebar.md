@@ -4,5 +4,6 @@
 
 **Code Documentation**
 
-* [[nut]]
+* [[nut]] _(the framework)_
+* [[Classes|nut#objects]]
 * [[Hooks]]
