@@ -15,4 +15,4 @@ The fields for this object is dependent on the implementation being used.
 |[[Inventory:sync]]|Synchronizes which items the inventory contains to client(s).|
 
 # Notes
-* The default implementation makes the [[Objects-Inventory]] seem more of an interface since functions that not have been overwritten will error.
+* The default implementation makes the [[Inventory|Objects-Inventory]] seem more of an interface since functions that not have been overwritten will error.
