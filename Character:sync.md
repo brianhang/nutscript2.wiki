@@ -1,16 +1,13 @@
 # Description
 ```lua
-Character:sync(client)
+Character:sync(recipient)
 ```
-This **server** function sets up a `Player` to represent the character. This includes features such as player model, player skin, etc...
+This **server** function networks the character's information to `recipient`. Note that certain variables may not be sent. This is determined by the character variables themselves.
 
 # Parameters
 |Name|Description|
 |---|---|
-|`client`|The `Player` to set up.|
+|`recipient`|Who receives the character information. If this is a `table`, then `Player`s inside the `table` will receive the information. If this is a `Player`, then only that player will receive the information. Otherwise, the character's owner receives the information.|
 
 # Side Effects
-* The given `client` is affected.
-
-# Errors
-* `client` is not a valid `Player`
+* Character information is networked to player(s).
