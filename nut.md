@@ -16,8 +16,8 @@ Libraries are groups of related functions that provide a specific functionality.
 |[[nut.plugin]]|Handles the loading and use of [[plugins|Plugins]].|
 |[[nut.util]]|Provides some utility functions.|
 
-# Objects
-NutScript provides some objects that are used around the framework to make life easier by keeping related data together (see [object oriented programming](http://searchsoa.techtarget.com/definition/object-oriented-programming)). You may be familiar with objects in Garry's Mod through stuff such as entities or weapons.!
+# Classes
+NutScript provides some classes that are used around the framework to make life easier by keeping related data together (see [object oriented programming](http://searchsoa.techtarget.com/definition/object-oriented-programming)). You may be familiar with objects in Garry's Mod through stuff such as entities or weapons.
 
 |Name|Description|
 |---|---|
