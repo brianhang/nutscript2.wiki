@@ -24,10 +24,10 @@ This library is a collection of useful functions that are not provided with Garr
 |[[Entity:getDoorPartner]]|Returns the door that is connected to this door.|
 |[[Entity:isChair]]|Returns whether or not an entity is a chair.|
 |[[Entity:isDoor]]|Returns whether or not an entity is a door.|
-|[[Player:isFemale]]|Returns whether or not a player has a female player model.|
 |[[Entity:isLocked]]|Returns whether or not an entity is locked.|
 |[[Player:doStaredAction]]|Run a function after a player has stared at an entity for a certain amount of time.|
 |[[Player:getItemDropPos]]|Returns a position for dropping things in front of a player.|
+|[[Player:isFemale]]|Returns whether or not a player has a female player model.|
 |[[Player:isStuck]]|Returns whether or not a player is stuck in something.|
 |[[Player:isRunning]]|Returns whether or not a player is running.|
 
