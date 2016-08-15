@@ -33,3 +33,4 @@ This library is a collection of useful functions that are not provided with Garr
 
 # Notes
 * This adds the [[ScreenResolutionChanged|Hooks-ScreenResolutionChanged]] hook that is called when the screen resolution has been changed.
+* If `entity.nutMuted` is set for some `Entity`, then that entity will not make any sounds.
