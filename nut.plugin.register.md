@@ -11,7 +11,7 @@ This **shared** function adds the given plugin to the `nut.plugins` list with it
 
 # Errors
 * `plugin` is not a table
-* `plugin` does not have a `identifier` key
+* `plugin` does not have a `id` key
 
 # Side Effects
 * The plugin is added to the `nut.plugins` table.
