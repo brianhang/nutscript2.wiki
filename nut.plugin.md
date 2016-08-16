@@ -14,7 +14,6 @@ This module handles the loading of [[plugins|Plugins]], which act like small add
 |[[nut.plugin.compress]]|Turns a folder plugin into a string that can be used with [[nut.plugin.loadFromData]].|
 |[[nut.plugin.load]]|Loads a plugin at a given path.|
 |[[nut.plugin.initialize]]|Loads all available plugins (if enabled).|
-|[[nut.plugin.isDisabled]]|Returns whether or not a plugin has been disabled.|
 |[[nut.plugin.loadComponents]]|Handles the including and loading of plugin components from a given path.|
 |[[nut.plugin.loadFromData]]|Uncompresses and sets up a compressed plugin (from [[nut.plugin.compress]]) for use.|
 |[[nut.plugin.register]]|Sets up a plugin for use from the given plugin data.|
