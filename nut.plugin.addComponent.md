@@ -1,24 +1,18 @@
 # Description
 ```lua
-success = nut.plugin.include(path[, name = “plugin”])
+nut.plugin.addComponent(name, info)
 ```
-This **shared** function is used to load a certain plugin at a given file/folder. The plugin is loaded as a file if the path ends with a _.lua_ extension. If the path ends with the _.dat_ extension, then the path is treated as a compressed plugin. Otherwise the path is treated as a folder. If loading a folder, the folder must have a _sh__\<name\>_.lua_ file inside.
-
-When loading, a temporary, global table called `PLUGIN` (or whatever name is in all upper-case) is created which is used to store all the fields of a plugin.
+This **shared** function registers a [[PluginComponentStruct]] so features can be added to plugins. Such features include things such as items, entities, etc...
 
 # Parameters
 |Name|Description|
 |---|---|
-|`path`|The path to where the plugin file(s) are located.|
-|`name`|The optional variable name for containing the plugin's data.|
+|`name`|The `string` identifier for the component.|
+|`info`|The [[PluginComponentStruct]] that contains information about the component.|
 
 # Side Effects
-* The `PLUGIN` (or whatever the all-caps version of name is) table exists globally during the function call.
-* The function is loaded and its functionality enabled.
-* The [[PluginLoaded|Hooks-PluginLoaded]] hook is called after the plugin has been loaded.
-* The [[PluginShouldLoad|Hooks-PluginShouldLoad]] hook is called before the plugin is loaded.
+* `nut.plugin.components` is modified
+# Errors
+* `name` is not a `string`
+* `info` is not a `table`
 
-# Returns
-|Name|Description|
-|---|---|
-|`success`|`true` if the plugin was loaded, `false` otherwise.|
