@@ -11,7 +11,7 @@ This **shared** function loads any added components for the given plugin.
 
 # Side Effects
 * The state of the gamemode may change depending on what loading a component does.
-* The [[PluginLoadComponents|Hooks-PluginLoadComponents]] hook is called.
+* The [[PluginLoadedComponents|Hooks-PluginLoadedComponents]] hook is called after all components were loaded.
 * The [[PluginComponentShouldLoad|Hooks-PluginComponentShouldLoad]] hook is called for each plugin about to load.
 
 # Errors
