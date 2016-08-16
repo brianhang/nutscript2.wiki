@@ -12,6 +12,7 @@ This **shared** function registers a [[PluginComponentStruct]] so features can b
 
 # Side Effects
 * `nut.plugin.components` is modified
+
 # Errors
 * `name` is not a `string`
 * `info` is not a `table`
