@@ -4,7 +4,6 @@ This module handles the loading of [[plugins|Plugins]], which act like small add
 # Fields
 |Name|Description|
 |---|---|
-|`disabled`|a list of plugin names that will not have its functionality enabled|
 |`components`|a list of extra parts of a plugin that will be loaded (e.g. items, entities, etc...)|
 
 # Functions
@@ -15,7 +14,6 @@ This module handles the loading of [[plugins|Plugins]], which act like small add
 |[[nut.plugin.initialize]]|Loads all available plugins (if enabled).|
 |[[nut.plugin.loadComponents]]|Handles the including and loading of plugin components from a given path.|
 |[[nut.plugin.register]]|Sets up a plugin for use from the given plugin data.|
-|[[nut.plugin.setDisabled]]|Sets whether or not a plugin is disabled.|
 
 # Notes
 * This module also creates a table called `nut.plugins` which is used to store all loaded plugins. A plugin can be accessed with `nut.plugins.name` where `name` is the name of the plugin.
