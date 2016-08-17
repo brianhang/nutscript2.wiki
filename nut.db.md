@@ -10,6 +10,7 @@ Since there are different types of databases and different modules for accessing
 |---|---|
 |`database`|Which database to use within a connection.|
 |`hostname`|The location of a database connection.|
+|`lastError`|A `string` containing the last SQL error encountered.|
 |`module`|Which implementation for the `nut.db` functions will be used.|
 |`modules`|A list of different implementations for the `nut.db` functions.|
 |`object`|A connection object for accessing a connection to a database.|
@@ -22,7 +23,6 @@ Since there are different types of databases and different modules for accessing
 |[[nut.db.connect]]|Connects to a database.|
 |[[nut.db.delete]]|Deletes rows within the given table under given conditions.|
 |[[nut.db.escape]]|Makes a string safer for queries.|
-|[[nut.db.getError]]|Returns the last error message.|
 |[[nut.db.getInsertID]]|Returns the index of the last inserted row.|
 |[[nut.db.insert]]|Inserts given values into the given table.|
 |[[nut.db.query]]|Does a raw query to the database.|
