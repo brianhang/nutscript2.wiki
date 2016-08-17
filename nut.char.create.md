@@ -50,7 +50,7 @@ nut.char.create(info, function(character)
     if (character) then
         print("Welcome to the world, "..character:getName().."!")
     else
-        print(nut.db.getLastError())
+        print(nut.db.lastError)
     end
 end)
 ```
