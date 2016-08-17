@@ -14,12 +14,13 @@ This **server** function starts a connection to a database. If `nut.db.connect` 
 * The `nut.db` function implementations are changed the corresponding given module's functions.
 * `nut.db.object` may be changed
 * A connection is established to a database.
+* The [[DatabaseConnected|Hooks-DatabaseConnected]] hook is called.
 
 # Errors
 * `sqlModule` is not a table
 * `sqlModule` does not have the any following keys: `connect`, `query`, and `escape`
 * The values for the keys are not functions
-* The [[DatabaseConnected|Hooks-DatabaseConnected]] hook is called.
+* Connection details are missing if required by `sqlModule`
 
 # Example
 ```lua
