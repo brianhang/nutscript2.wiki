@@ -14,7 +14,7 @@ This **shared** function loads teams and classes within `path`. Teams will be lo
 * `nut.team.classes` is modified
 
 # Errors
-* `path` is not a `string`
+* `base` is not a `string`
 
 # Example
 ```lua
