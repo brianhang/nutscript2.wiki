@@ -14,7 +14,8 @@ This **server** function starts a connection to a database. If `nut.db.connect` 
 * The `nut.db` function implementations are changed the corresponding given module's functions.
 * `nut.db.object` may be changed
 * A connection is established to a database.
-* The [[DatabaseConnected|Hooks-DatabaseConnected]] hook is called.
+* The [[DatabaseConnected|Hooks-DatabaseConnected]] hook is called if the connect was successful.
+* The [[DatabaseConnectionFailed|Hooks-DatabaseConnectionFailed]] hook is called if the connection failed.
 
 # Errors
 * `sqlModule` is not a table
