@@ -8,7 +8,7 @@ This **server** function uses the given character information to insert a new ch
 |Name|Description|
 |---|---|
 |`info`|A `table` of information about the character. The keys should correspond to character variables set up with [[nut.char.registerVar]].|
-|`callback`|An _optional_ `function` that runs once the character is made. The only parameter for the callback is the new [[Character|Objects-Character]] object.|
+|`callback`|An _optional_ `function` that runs once the character is made. The only parameter for the callback is the new [[Character|Objects-Character]] object. This object may be `nil` if the character could not be inserted.|
 |`context`|An _optional_ `table` to provide some arbitrary information for character creation. This is passed along to the hooks mentioned below.|
 
 # Side Effects
@@ -47,6 +47,10 @@ local info = {
 -- Create the character with the information above.
 nut.char.create(info, function(character)
     -- Welcome the character once made.
-    print("Welcome to the world, "..character:getName().."!")
+    if (character) then
+        print("Welcome to the world, "..character:getName().."!")
+    else
+        print(nut.db.getLastError())
+    end
 end)
 ```
