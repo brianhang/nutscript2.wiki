@@ -16,7 +16,7 @@ This **server** function removes rows within `tableName` that fit the given `con
 * Rows are deleted from the database.
 
 # Errors
-* `condition` is not a string
+* `tableName` is not a `string`
 
 # Example
 ```lua
