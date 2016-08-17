@@ -42,7 +42,7 @@ nut.char.insert(info, function(id)
         print("Created character #"..id)
     else
         print("Inserting failed!")
-        print(nut.db.getLastError())
+        print(nut.db.lastError)
     end
 end)
 ```
