@@ -7,11 +7,12 @@ This **server** function runs a selection query for the given fields in the `tab
 # Parameters
 |Name|Description|
 |---|---|
-|`tableName`|Which table to select data from.|
-|`fields`|A table of fields to select from. If `fields` is not a table, all fields will be selected. If `fields` is empty, then the function does nothing.|
-|`condition`|An optional string that determines whether or not a row is selected.|
-|`callback`|An optional function that is called after the query is finished. The only parameter is `result`. If no errors were encountered, then `result` is a table containing the selected rows. Otherwise, `result` is `nil`.|
-|`order`|An optional string for ordering the selection.|
+|`tableName`|A `string` containing which `table` to select data from.|
+|`fields`|A `table` of fields to select from. If `fields` is not a table, all fields will be selected. If `fields` is empty, then the function does nothing.|
+|`condition`|An _optional_ `string` that determines whether or not a row is selected.|
+|`callback`|An _optional_ `function` that is called after the query is finished. The only parameter is `result`. If no errors were encountered, then `result` is a table containing the selected rows. Otherwise, `result` is `nil`.|
+|`limit`|An _optional_ `string` or `number` to limit the number of selections. By default there is no limit.|
+|`order`|An _optional_ `string` for ordering the selection.|
 
 # Side Effects
 * The database is queried for rows.
@@ -27,5 +28,5 @@ nut.db.select("characters", {"id", "name"}, "model = 'models/police.mdl'", funct
             print("Found officer "..v.name.." with ID #"..v.id)
         end
     end
-end, "name")
+end, nil, "name")
 ```
