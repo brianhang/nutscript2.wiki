@@ -5,6 +5,15 @@
 **Code Documentation**
 
 * [[nut]]
+ * [[nut.char]]
+ * [[nut.chat]]
+ * [[nut.currency]]
+ * [[nut.data]]
+ * [[nut.db]]
+ * [[nut.item]]
+ * [[nut.team]]
+ * [[nut.plugin]]
+ * [[nut.util]]
 * [[Classes|nut#classes]]
 * [[Hooks]]
 
