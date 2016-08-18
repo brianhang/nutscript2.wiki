@@ -1,6 +1,6 @@
 # Description
 ```lua
-nut.db.select(tableName, fields, condition, callback, order)
+nut.db.select(tableName, fields, condition, callback, limit, order)
 ```
 This **server** function runs a selection query for the given fields in the `tableName` table. Rows are only selected if they satisfy `condition`. The results of the selection can be set using the `order` parameter.
 
