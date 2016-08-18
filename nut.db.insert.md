@@ -13,7 +13,7 @@ This **server** function inserts a new row in the `tableName` table. The keys of
 
 # Side Effects
 * A row is inserted into the database.
-* `nut.db.lastID` is updated
+* `nut.db.lastID` is updated for `tmysql4`
 
 # Errors
 * `data` is not a table
