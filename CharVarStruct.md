@@ -8,6 +8,6 @@ A `table` containing information needed to create a new character variable.
 |`field`|An _optional_ `string` for the column name in the database that corresponds to this variable.|
 |`isConstant`|If `true`, then a setter function is _not_ made for this variable.|
 |`onGet`|An _optional_ `function` that is called to get the value of the character variable.|
-|`onSet`|An _optional_ `function` for what to do when the variable is being changed.|
+|`onSet`|An _optional_ `function` for what to do when the variable is being changed.
 |`onValidate`|An _optional_ `function` that returns whether or not the given value is acceptable. The parameters for this function is the value to test and the context for the character creation. The context is the same as the context `table` in [[nut.char.create]].|
 |`replication`|An _optional_ value for how the values should be networked to players. `CHARVAR_PUBLIC` for networking the variable to everyone. `CHARVAR_PRIVATE` for only networking to the character's owner. `CHARVAR_NONE` for no networking at all. Or, this can be a `function` that takes in the [[Character|Objects-Character]] character and returns a list of players to network to. By default, this is `CHARVAR_PRIVATE`.|
