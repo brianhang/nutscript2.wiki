@@ -1,6 +1,6 @@
 # Description
 ```lua
-valid, fault = nut.char.validateInfo(info)
+valid, fault = nut.char.validateInfo(info, context)
 ```
 This **shared** function checks the validity of all the values within `info`.
 
@@ -8,6 +8,7 @@ This **shared** function checks the validity of all the values within `info`.
 |Name|Description|
 |---|---|
 |`info`|The `table` of character information to check.|
+|`context`|A `table` containing arbitrary information passed from [[nut.char.create]]. This may be an empty table.|
 
 # Side Effects
 * The [[CharacterValidateInfo|Hooks-CharacterValidateInfo]] hook is called to have custom validation done first.
