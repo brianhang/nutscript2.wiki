@@ -7,6 +7,7 @@ A `table` containing information needed to create a new character variable.
 |`default`|The _optional_ default value for this variable.|
 |`field`|An _optional_ `string` for the column name in the database that corresponds to this variable.|
 |`isConstant`|If `true`, then a setter function is _not_ made for this variable.|
+|`notNull`|A `boolean` for whether or not this variable can be `null` in the database.|
 |`onGet`|An _optional_ `function` that is called to get the value of the character variable. The parameters are the [[Character|Objects-Character]] followed by varargs.|
 |`onLoad`|An _optional_ `function` that is called when a character is being loaded from the database. The only parameter is the [[Character|Objects-Character]] object that is being saved.|
 |`onSave`|An _optional_ `function` that is called when this variable is being saved to the database. If set, then the normal saving of the variable is prevented. The only parameter is the [[Character|Objects-Character]] object that is being saved.|
