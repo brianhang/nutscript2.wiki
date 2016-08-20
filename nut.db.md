@@ -27,6 +27,7 @@ Since there are different types of databases and different modules for accessing
 |[[nut.db.insert]]|Inserts given values into the given table.|
 |[[nut.db.query]]|Does a raw query to the database.|
 |[[nut.db.select]]|Selects given fields in the given table.|
+|[[nut.db.toString]]|Converts a value into a string for use in queries.|
 |[[nut.db.update]]|Updates certain values in the given table.|
 
 # Notes
