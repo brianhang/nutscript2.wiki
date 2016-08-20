@@ -1,6 +1,6 @@
 # Description
 ```lua
-status, reason = nut.char.insert(info, callback)
+nut.char.insert(info, callback)
 ```
 This **server** function creates a new entry within the database with the given character information.
 
@@ -9,12 +9,6 @@ This **server** function creates a new entry within the database with the given 
 |---|---|
 |`info`|A `table` containing character information.|
 |`callback`|An _optional_ `function` that is called once the character is inserted. The only parameter is a `number` that is the character's ID. However, the ID may be `nil` if inserting the character failed.|
-
-# Returns
-|Name|Description|
-|---|---|
-|`status`|`true` if an attempt was made to insert the character, `false` otherwise.|
-|`reason`|If `status` is `false`, this is a `string` containing the reason why.|
 
 # Side Effects
 * A character is inserted into the database.
