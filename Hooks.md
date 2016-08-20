@@ -19,6 +19,7 @@
 * [[CharacterDataChanged|Hooks-CharacterDataChanged]]
 * [[CharacterDeleted|Hooks-CharacterDeleted]]
 * [[CharacterLoaded|Hooks-CharacterLoaded]]
+* [[CharacterTempVarChanged|Hooks-CharacterTempVarChanged]]
 * [[CharacterValidateInfo|Hooks-CharacterValidateInfo]]
 * [[CharacterVarChanged|Hooks-CharacterVarChanged]]
 * [[ChatAdjustContext|Hooks-ChatAdjustContext]]
