@@ -2,7 +2,7 @@
 ```lua
 Character:sync(recipient)
 ```
-This **server** function networks the character's information to `recipient`. Note that certain variables may not be sent. This is determined by the character variables themselves.
+This **server** function networks the character's information to `recipient`. Note that certain variables may not be sent. This is determined by the character variables themselves. Synchronizing a character is when a character object is first made on the client, so you should synchronize a character when it is created on the server. For example, you should synchronize the character when loading a character or creating a new character.
 
 # Parameters
 |Name|Description|
