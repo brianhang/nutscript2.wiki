@@ -11,3 +11,4 @@ This **server** function networks the character's information to `recipient`. No
 
 # Side Effects
 * Character information is networked to player(s).
+* The [[CharacterSync|Hooks-CharacterSync]] hook is called after the variables have been synchronized.
