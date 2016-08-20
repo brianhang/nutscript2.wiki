@@ -15,6 +15,7 @@
 * [[ScreenResolutionChanged|Hooks-ScreenResolutionChanged]]
 
 ## Shared
+* [[CharacterClassChanged|Hooks-CharacterClassChanged]]
 * [[CharacterDeleted|Hooks-CharacterDeleted]]
 * [[CharacterLoaded|Hooks-CharacterLoaded]]
 * [[CharacterValidateInfo|Hooks-CharacterValidateInfo]]
