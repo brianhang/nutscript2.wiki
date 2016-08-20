@@ -36,18 +36,17 @@ local info = {
     name = "John Doe",
     desc = "A regular person.",
     model = "models/player/police.mdl",
-    job = "citizen",
-    money = 0,
-    data = {
-        regular = true,
-        person = true
-    }
+    job = TEAM_CITIZEN,
+    money = 0
 }
 
 -- Create the character with the information above.
 nut.char.create(info, function(character)
     -- Welcome the character once made.
     if (character) then
+        character:setData("regular", true)
+        character:setData("person", true)
+
         print("Welcome to the world, "..character:getName().."!")
     else
         print(nut.db.lastError)
