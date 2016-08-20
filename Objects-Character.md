@@ -19,7 +19,6 @@ The `Character` object is used to keep roleplay information together for a playe
 |[[Character:getInv]]|Returns an [[Inventory|Objects-Inventory]] object that belongs to the character.|
 |[[Character:getModel]]|Returns the model of a character.|
 |[[Character:getName]]|Returns the character's name.|
-|[[Character:getOwner]]|Returns which 64-bit SteamID owns this character.|
 |[[Character:getPlayer]]|Returns the `Player` that owns the character.|
 |[[Character:getTeam]]|Returns which team the character belongs to.|
 |[[Character:getVar]]|Returns a temporary variable for the character.|
