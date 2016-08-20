@@ -1,6 +1,12 @@
 # Description
 The `Character` object is used to keep roleplay information together for a player. Roleplay information includes things such as a name, description, model, and money. The `Character` object can be extended with [[nut.char.registerVar]] to hold extra information that your gamemode might need.
 
+# Fields
+|Name|Description|
+|---|---|
+|`owner`|The 64-bit SteamID `string` of the character's owner.|
+|`vars`|A `table` containing the values for character variables.|
+
 # Functions
 |Name|Description|
 |---|---|
