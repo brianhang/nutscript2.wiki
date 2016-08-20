@@ -1,5 +1,5 @@
 # Welcome!
-NutScript 2 is a free roleplay gamemode framework, meaning you can create roleplay gamemodes quicker! Unlike NutScript 1, NutScript 2 will require more Lua knowledge to create a gamemode. The goal is to make creating _any_ roleplay gamemode easier rather than providing a template (which means the variety is limited) and only allowing the user to fill in some blanks.
+NutScript 2 is a free roleplay gamemode framework, meaning you can create roleplay gamemodes quicker! Unlike NutScript 1, NutScript 2 will require more Lua knowledge to create a gamemode. The goal is to make creating _any_ roleplay gamemode easier by just providing bare bone components and allowing a majority of the features to be included using plugins. In comparison, NutScript 1(.1) provided a template (which means the variety of gamemodes made were limited) and plugins only provided some minor features.
 
 ***
 
