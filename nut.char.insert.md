@@ -12,6 +12,7 @@ This **server** function creates a new entry within the database with the given 
 
 # Side Effects
 * A character is inserted into the database.
+* `info` is missing a non-null field.
 
 # Errors
 * `info` is not a `table`
