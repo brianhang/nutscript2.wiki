@@ -8,6 +8,7 @@ A `table` containing information needed to create a new character variable.
 |`field`|An _optional_ `string` for the column name in the database that corresponds to this variable.|
 |`isConstant`|If `true`, then a setter function is _not_ made for this variable. This also prevents this variable from being used as character information for [[nut.char.insert]].|
 |`notNull`|An _optional_ `boolean` for whether or not this variable can be `null` in the database.|
+|`onDelete`|An _optional_ `function` that is called when a character has been removed from the database. The only parameter is a `number` that is the deleted character's ID.|
 |`onGet`|An _optional_ `function` that is called to get the value of the character variable. The parameters are the [[Character|Objects-Character]] followed by varargs.|
 |`onLoad`|An _optional_ `function` that is called when a character is being loaded from the database. The only parameter is the [[Character|Objects-Character]] object that is being saved.|
 |`onSave`|An _optional_ `function` that is called when this variable is being saved to the database. If set, then the normal saving of the variable is prevented. The only parameter is the [[Character|Objects-Character]] object that is being saved. You can set this to `CHARVAR_NOSAVE` to not save this.|
