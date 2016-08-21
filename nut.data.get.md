@@ -1,6 +1,6 @@
 # Description
 ```lua
-value = nut.data.get(key, default)
+value = nut.data.get(key, default, ignoreMap, global)
 ```
 This **shared** function returns the last set data value for the given `key`. If the key could not be found, then `default` is returned instead.
 
@@ -9,6 +9,8 @@ This **shared** function returns the last set data value for the given `key`. If
 |---|---|
 |`key`|The identifier for the data value.|
 |`default`|The value to return if the data value could not be found.|
+|`ignoreMap`|A `boolean` for whether or not the data is stored only for the current map.|
+|`global`|A `boolean` for whether or not the data value is only for the current gamemode.|
 
 # Side Effects
 * The data file may be read from disk.
