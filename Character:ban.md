@@ -7,7 +7,7 @@ This **server** function prevents this character from being used in the future f
 # Parameters
 |Name|Description|
 |---|---|
-|`time`|A `number` for how long to have the character banned in _seconds_. If this is `0` or no arguments are passed, then the ban is permanent. |
+|`time`|A `number` for how long to have the character banned in _seconds_. If this is not a `number`, then the ban is permanent. |
 |`reason`|An _optional_ `string` for why the character was banned.|
 
 # Side Effects
