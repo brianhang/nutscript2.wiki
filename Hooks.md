@@ -1,9 +1,14 @@
 # Hook List
 ## Server
 * [[CharacterAdjustInfo|Hooks-CharacterAdjustInfo]]
+* [[CharacterBanned|Hooks-CharacterBanned]]
 * [[CharacterCreated|Hooks-CharacterCreated]]
+* [[CharacterKicked|Hooks-CharacterKicked]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
 * [[CharacterSave|Hooks-CharacterSave]]
+* [[CharacterSetup|Hooks-CharacterSetup]]
+* [[CharacterSync|Hooks-CharacterSync]]
+* [[CharacterUnbanned|Hooks-CharacterUnbanned]]
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
