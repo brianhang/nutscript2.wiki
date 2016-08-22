@@ -19,5 +19,4 @@ The currency system is used to allow characters to have money.
 |Name|Description|
 |---|---|
 |[[Character:giveMoney]]|Gives a character a given amount of money.|
-|[[Character:setMoney]]|Sets a character's money to a given amount.]]
-|[[Character:takeMoney]]|Takes a certain amount of money from a character.]]
+|[[Character:takeMoney]]|Takes a certain amount of money from a character.|
