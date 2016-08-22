@@ -17,3 +17,7 @@ The character library creates functions that make it easy to store roleplay rela
 |[[nut.char.new]]|Creates a new character object.|
 |[[nut.char.registerVar]]|Adds a new character variable.|
 |[[nut.char.validateInfo]]|Checks for the validity of all given character information.|
+
+# Notes
+* Use the `CHARACTERS` global variable for accessing the characters table in database queries.
+* Use the `CHAR_DATA` global variable for accessing the character data table in database queries.
