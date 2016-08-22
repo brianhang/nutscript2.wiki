@@ -11,6 +11,7 @@ This **server** function sets up a `Player` to represent the character and makes
 
 # Side Effects
 * The given `client` is affected.
+* The [[CharacterSetup|Hooks-CharacterSetup]] hook is called.
 
 # Errors
 * `client` is not a valid `Player`
