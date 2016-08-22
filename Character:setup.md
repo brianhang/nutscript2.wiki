@@ -2,7 +2,7 @@
 ```lua
 Character:setup(client)
 ```
-This **server** function sets up a `Player` to represent the character. This includes features such as player model, player skin, etc...
+This **server** function sets up a `Player` to represent the character and makes the player's active character to be this character. This includes features such as player model, player skin, etc...
 
 # Parameters
 |Name|Description|
