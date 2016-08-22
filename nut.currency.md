@@ -11,6 +11,7 @@ The currency system is used to allow characters to have money.
 # Functions
 |Name|Description|
 |---|---|
+|[[nut.currency.set]]|Sets the currency for the gamemode.|
 |[[nut.currency.spawn]]|Creates a money entity that contains a given amount of money.|
 |[[nut.currency.toString]]|Returns the string representation for a certain amount of money.|
 
