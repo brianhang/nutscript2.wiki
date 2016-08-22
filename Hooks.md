@@ -3,6 +3,7 @@
 * [[CharacterAdjustInfo|Hooks-CharacterAdjustInfo]]
 * [[CharacterCreated|Hooks-CharacterCreated]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
+* [[CharacterSave|Hooks-CharacterSave]]
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
