@@ -9,9 +9,6 @@ This **shared** function converts the given numeric amount into a string represe
 |---|---|
 |`amount`|The amount of money.|
 
-# Errors
-* `amount` is not a `number`
-
 # Returns
 |Name|Description|
 |---|---|
