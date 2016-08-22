@@ -8,6 +8,7 @@
 * [[CharacterSave|Hooks-CharacterSave]]
 * [[CharacterSetup|Hooks-CharacterSetup]]
 * [[CharacterSync|Hooks-CharacterSync]]
+* [[CharacterTransferred|Hooks-CharacterTransferred]]
 * [[CharacterUnbanned|Hooks-CharacterUnbanned]]
 * [[ChatMessageAdjust|Hooks-ChatMessageAdjust]]
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
