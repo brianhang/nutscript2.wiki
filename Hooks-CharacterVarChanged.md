@@ -2,7 +2,7 @@
 ```lua
 CharacterVarChanged(character, variable, oldValue, newValue)
 ```
-This **shared** hook is called when a variable (that is set up by [[nut.char.registerVar]]) has been changed.
+This **shared** hook is called when a variable (that is set up by [[nut.char.registerVar]]) has been changed. This is not called for variables that completely overwrite the setter function.
 
 # Parameters
 |Name|Description|
