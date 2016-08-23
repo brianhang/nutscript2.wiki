@@ -19,7 +19,7 @@ This **shared** function determines which chat mode will be used (which can then
 # Returns
 |Name|Description|
 |---|---|
-|`mode`|The type of chat message that should be used.|
+|`mode`|The type of chat message that should be used. If a chat mode could not be found, `"unknown"` is returned.|
 |`newMessage`|The message that should be spoken.|
 |`context`|A `table` of arbitrary data about the chatted text.|
 
