@@ -2,7 +2,7 @@
 ```lua
 recipients = nut.chat.getRecipients(speaker, mode, message, context)
 ```
-This **shared** function determines which players can hear a chat message being sent.
+This **shared** function determines which players can hear a chat message being sent. If an invalid chat mode is given, then the function returns an empty `table`.
 
 # Parameters
 |Name|Description|
