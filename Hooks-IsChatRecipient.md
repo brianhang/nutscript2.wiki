@@ -11,7 +11,7 @@ This **shared** hook is called while the recipients for a chat message are being
 |`listener`|A `Player` that is being tested for being a recipient.|
 |`mode`|A `string` containing the identifier for the message type.|
 |`message`|A `string` containing the message.|
-|`context`|A `table` containing arbitrary information about the message.| 
+|`context`|A `table` containing arbitrary information about the message. This may be `nil`.| 
 
 # Returns
 |Name|Description|
