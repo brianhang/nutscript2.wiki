@@ -15,6 +15,7 @@ This **shared** function determines which chat mode will be used (which can then
 * `message` is not a `string`
 * The [[ChatAdjustMode|Hooks-ChatAdjustMode]] hook is called to modify `mode`.
 * After, the [[ChatAdjustContext|Hooks-ChatAdjustContext]] hook is called to modify `context`.
+* After, the [[ChatAdjustMessage|Hooks-ChatAdjustMessage]] hook is called to change the message.
 
 # Returns
 |Name|Description|
