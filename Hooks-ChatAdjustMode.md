@@ -1,6 +1,6 @@
 # Description
 ```lua
-newMode = ChatAdjustMode(speaker, message, mode)
+newMode = ChatAdjustMode(speaker, mode, message)
 ```
 This **shared** hook is called while a chat message is being parsed. This hook allows for the suggested chat mode to be altered.
 
@@ -8,8 +8,8 @@ This **shared** hook is called while a chat message is being parsed. This hook a
 |Name|Description|
 |---|---|
 |`speaker`|The `Player` that is chatting.|
-|`message`|A `string` containing the chat message.|
 |`mode`|The `string` identifier for the suggested chat mode.|
+|`message`|A `string` containing the chat message.|
 
 # Returns
 |Name|Description|
