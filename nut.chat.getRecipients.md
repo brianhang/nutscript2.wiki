@@ -15,9 +15,6 @@ This **shared** function determines which players can hear a chat message being 
 # Side Effects
 * The [[IsChatRecipient|Hooks-IsChatRecipient]] hook is called for each player to change the recipient status.
 
-# Errors
-* `speaker` is not an `Entity`
-
 # Returns
 |Name|Description|
 |---|---|
