@@ -1,8 +1,8 @@
 # Description
 ```lua
-fault = nut.chat.send(speaker, mode, message)
+nut.chat.send(speaker, mode, message)
 ```
-This **server** function sends a chat message with the given mode to the appropriate recipients.
+This **server** function sends a chat message with the given mode to the appropriate recipients. If the given `mode` is not a valid chat mode, the message is not sent.
 
 # Parameters
 |Name|Description|
@@ -11,10 +11,9 @@ This **server** function sends a chat message with the given mode to the appropr
 |`mode`|The `string` identifier for the type of chat message being sent.|
 |`message`|The message to send.|
 
-# Fault
-|Name|Description|
-|---|---|
-|`fault`|If this is a `string`, then the message failed to be sent. This `string` contains why the message failed to be sent.|
+# Errors
+* `speaker` is not a valid player
+* `message` is not a `string`
 
 # Side Effects
 * The [[ChatMessageAdjust|Hooks-ChatMessageAdjust]] hook is called to change the chat message.
