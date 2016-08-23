@@ -18,6 +18,7 @@
 * [[DoorBlasted|Hooks-DoorBlasted]]
 
 ## Client
+* [[ChatGetName|Hooks-ChatGetName]]
 * [[ChatMessageReceived|Hooks-ChatMessageReceived]]
 * [[ScreenResolutionChanged|Hooks-ScreenResolutionChanged]]
 
