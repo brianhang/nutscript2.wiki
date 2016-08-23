@@ -13,7 +13,7 @@ This **shared** hook is called while the recipients for a chat message are being
 # Returns
 |Name|Description|
 |---|---|
-|``||
+|`isRecipient`|`true` if the listener can hear the speaker.|
 
 # Example
 ```lua
