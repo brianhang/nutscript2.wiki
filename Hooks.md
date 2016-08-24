@@ -21,6 +21,7 @@
 * [[ChatGetName|Hooks-ChatGetName]]
 * [[ChatMessageReceived|Hooks-ChatMessageReceived]]
 * [[ScreenResolutionChanged|Hooks-ScreenResolutionChanged]]
+* [[ShouldChatTick|Hooks-ShouldChatTick]]
 
 ## Shared
 * [[CharacterClassChanged|Hooks-CharacterClassChanged]]
