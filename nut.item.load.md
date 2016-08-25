@@ -1,6 +1,6 @@
 # Description
 ```lua
-nut.item.load(path, parentItem)
+nut.item.load(path, parentItem, isAbstract)
 ```
 This **shared** function loads an item from the given path and registers it so it can be used in the future. If a parent item is specified, the item will inherit the properties of it.
 
@@ -9,9 +9,10 @@ This **shared** function loads an item from the given path and registers it so i
 |---|---|
 |`path`|The `string` path to the item's file.|
 |`parentItem`|The _optional_ `string` identifier for the parent item.|
+|`isAbstract`|An _optional_ `boolean` for whether or not the item is an abstract item.|
 
 # Side Effects
-* `nut.item.list` is modified
+* `nut.item.list` or `nut.item.abstract` is modified
 
 # Errors
 * `path` is not a `string`
