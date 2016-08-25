@@ -10,10 +10,10 @@ This **shared** function sets up and adds the given item to the list of all item
 |`item`|A `table` containing information about the item.|
 
 # Side Effects
-* `nut.item.list` is changed
-* The [[ItemRegistered|Hooks-ItemRegistered]] hook is called.
+* `nut.item.list` or `nut.item.abstract` is changed
 * [[ITEM:onRegistered]] is called after the item has been registered.
 * [[ITEM:onChildRegistered]] for the parent item is called after the item has been registered.
+* The [[ItemRegistered|Hooks-ItemRegistered]] hook is called.
 
 # Errors
 * `item` is not a `table`
