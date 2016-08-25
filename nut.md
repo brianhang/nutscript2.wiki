@@ -27,3 +27,6 @@ NutScript provides some classes that are used around the framework to make life 
 
 # Hooks
 In order to allow further customization, [[hooks|Hooks]] are used. Hooks allow for your own code to be ran when something happens in a clean way, rather than changing the framework itself. You should not need to change the framework code as it may change in the future so your work could be lost.
+
+# Notes
+* Before using `DeriveGamemode("nutscript")`, you can set `NUT_BASE` to be a `string` containing your desired base gamemode. So having `NUT_BASE = "sandbox"` will include Sandbox features.
