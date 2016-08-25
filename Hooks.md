@@ -34,6 +34,7 @@
 * [[ChatAdjustContext|Hooks-ChatAdjustContext]]
 * [[ChatAdjustMode|Hooks-ChatAdjustMode]]
 * [[IsChatRecipient|Hooks-IsChatRecipient]]
+* [[ItemRegistered|Hooks-ItemRegistered]]
 * [[PluginDisabled|Hooks-PluginDisabled]]
 * [[PluginInitialized|Hooks-PluginInitialized]]
 * [[PluginLoaded|Hooks-PluginLoaded]]
