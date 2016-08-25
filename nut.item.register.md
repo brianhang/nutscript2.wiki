@@ -12,6 +12,8 @@ This **shared** function sets up and adds the given item to the list of all item
 # Side Effects
 * `nut.item.list` is changed
 * The [[ItemRegistered|Hooks-ItemRegistered]] hook is called.
+* [[ITEM:onRegistered]] is called after the item has been registered.
+* [[ITEM:onChildRegistered]] for the parent item is called after the item has been registered.
 
 # Errors
 * `item` is not a `table`
