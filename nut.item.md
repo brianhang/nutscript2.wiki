@@ -23,3 +23,4 @@ This library provides functions to load items and empty implementations for inve
 # Notes
 * The empty implementations will error unless overwritten.
 * Abstract items are items that are only used as a base class for other items. These items can _not_ be created.
+* Items in `items/base` are loaded first as abstract items.
