@@ -25,4 +25,4 @@ This **shared** function runs the given command with the given arguments. If thi
 |Name|Description|
 |---|---|
 |`success`|`true` if the command ran successfully, `false` otherwise.|
-|`reason`|If `success` is `false`, this is the reason why. This may be `nil`.|
+|`reason`|If `success` is `false`, this is the reason why. By default, this is an empty string.|
