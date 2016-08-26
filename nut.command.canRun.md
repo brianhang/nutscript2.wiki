@@ -12,7 +12,6 @@ This **server** function determines whether or not `client` can run the given co
 
 # Errors
 * `command` is not a `string`
-* `info` does not contain `onRun`
 
 # Returns
 |Name|Description|
