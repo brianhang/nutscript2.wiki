@@ -8,6 +8,7 @@ Libraries are groups of related functions that provide a specific functionality.
 |-------------|-------------|
 |[[nut.char]]|A system for storing roleplay information for players.|
 |[[nut.chat]]|A system for having different modes of communication.|
+|[[nut.command]]|A system for creating chat and console commands.|
 |[[nut.currency]]|A system that allows for currency for characters.|
 |[[nut.data]]|Provides an easy way store and access arbitrary data for a server.|
 |[[nut.db]]|Provides access to a database for accessing and storing data.|
