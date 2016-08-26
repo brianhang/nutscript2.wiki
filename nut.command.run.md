@@ -32,3 +32,6 @@ This **shared** function runs the given command with the given arguments. If thi
 -- Run the test command on the first player with various arguments.
 nut.command.run(Entity(1), "test", "a", "b", "c", 1, 2, 3)
 ```
+
+# Notes
+* The maximum number of command arguments is 256.
