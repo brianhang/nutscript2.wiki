@@ -1,10 +1,10 @@
 # Description
 ```lua
 -- Server-side:
-success, reason = nut.command.run(client, command, arguments)
+success, reason = nut.command.run(client, command, ...)
 
 -- Client-side:
-success, reason = nut.command.run(command, arguments)
+success, reason = nut.command.run(command, ...)
 ```
 This **shared** function runs the given command with the given arguments. If this function is called client-side, then the client notifies the server that the command is being ran.
 
@@ -13,7 +13,7 @@ This **shared** function runs the given command with the given arguments. If thi
 |---|---|
 |`client`|On the server, this is the `Player` that is running the command.|
 |`command`|A `string` containing the name of the command.|
-|`arguments`|An _optional_ `table` of arguments that is passed to the command's `onRun` function.|
+|`...`|A variable number of arguments that are passed to the command's `onRun` function.|
 
 # Side Effects
 * The desired command is ran.
@@ -26,3 +26,9 @@ This **shared** function runs the given command with the given arguments. If thi
 |---|---|
 |`success`|`true` if the command ran successfully, `false` otherwise.|
 |`reason`|If `success` is `false`, this is the reason why. By default, this is an empty string.|
+
+# Example
+```lua
+-- Run the test command on the first player with various arguments.
+nut.command.run(Entity(1), "test", "a", "b", "c", 1, 2, 3)
+```
