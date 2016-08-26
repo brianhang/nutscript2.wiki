@@ -2,7 +2,7 @@
 ```lua
 canRun = nut.command.canRun(client, command)
 ```
-This **server** function determines whether or not `client` can run the given command.
+This **server** function determines whether or not `client` can run the given command. If `client` is the server console, then the command can be ran only if `allowConsole` is set for the command.
 
 # Parameters
 |Name|Description|
