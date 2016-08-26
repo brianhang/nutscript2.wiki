@@ -1,6 +1,6 @@
 # Description
 ```lua
-DataSet(key, oldValue, newValue)
+DataSet(key, oldValue, newValue, ignoreMap, global)
 ```
 This **server** hook is called after a data value has been set by a call to [[nut.data.set]].
 
@@ -10,6 +10,8 @@ This **server** hook is called after a data value has been set by a call to [[nu
 |`key`|The `string` identifier for the data value.|
 |`oldValue`|The previous set value.|
 |`newValue`|The new set value.|
+|`ignoreMap`|A `boolean` for whether or not the data is stored only for the current map.|
+|`global`|A `boolean` for whether or not the data value is only for the current gamemode.|
 
 # Example
 ```lua
