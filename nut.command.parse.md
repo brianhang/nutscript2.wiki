@@ -1,0 +1,22 @@
+# Description
+```lua
+foundCommand = nut.command.parse(speaker, message)
+```
+This **server** function determines which command is being ran and runs the command from the given message.
+
+# Parameters
+|Name|Description|
+|---|---|
+|`speaker`|The `Player` that is speaking.|
+|`message`|A `string` containing what `client` spoke.|
+
+# Side Effects
+* A command is ran if matched.
+
+# Errors
+* `message` is not a `string`
+
+# Returns
+|Name|Description|
+|---|---|
+|`foundCommand`|`true` if a command was found and the message should be ignored.|
