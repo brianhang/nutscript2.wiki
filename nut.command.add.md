@@ -16,6 +16,7 @@ This **shared** function sets up a new command called `name`.
 # Errors
 * `name` is not a `string`
 * `info` is not a `table`
+* `info` does not contain `onRun`
 
 # Example
 ```lua
