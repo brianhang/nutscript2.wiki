@@ -35,3 +35,4 @@ nut.command.run(Entity(1), "test", "a", "b", "c", 1, 2, 3)
 
 # Notes
 * The maximum number of command arguments is 256.
+* For the client, there is a cooldown of 0.1 seconds until the next command can be ran.
