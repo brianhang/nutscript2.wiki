@@ -14,7 +14,6 @@
 * [[ChatMessageSent|Hooks-ChatMessageSent]]
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
 * [[DatabaseConnectionFailed|Hooks-DatabaseConnectionFailed]]
-* [[DataSet|Hooks-DataSet]]
 * [[DoorBlasted|Hooks-DoorBlasted]]
 
 ## Client
@@ -33,6 +32,7 @@
 * [[CharacterVarChanged|Hooks-CharacterVarChanged]]
 * [[ChatAdjustContext|Hooks-ChatAdjustContext]]
 * [[ChatAdjustMode|Hooks-ChatAdjustMode]]
+* [[DataSet|Hooks-DataSet]]
 * [[IsChatRecipient|Hooks-IsChatRecipient]]
 * [[ItemRegistered|Hooks-ItemRegistered]]
 * [[PluginDisabled|Hooks-PluginDisabled]]
