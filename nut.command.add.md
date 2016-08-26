@@ -15,6 +15,7 @@ This **shared** function sets up a new command called `name`.
 
 # Errors
 * `name` is not a `string`
+* `name` contains a character that is not alphanumeric nor a underscore.
 * `info` is not a `table`
 * `info` does not contain `onRun`
 
