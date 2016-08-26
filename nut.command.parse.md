@@ -12,6 +12,8 @@ This **server** function determines which command is being ran and runs the comm
 
 # Side Effects
 * A command is ran if matched.
+* The [[CommandRan|Hooks-CommandRan]] hook is called if the command ran and succeeded.
+* The [[CommandFailed|Hooks-CommandFailed]] hook is called if the command ran and failed.
 
 # Errors
 * `message` is not a `string`
