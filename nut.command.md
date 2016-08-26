@@ -14,4 +14,4 @@ The command library is an extension of the [[concommand|http://wiki.garrysmod.co
 |[[nut.command.canRun]]|Returns whether or not a player can run the given command.|
 |[[nut.command.parse]]|Finds which command was being run by a chat message and runs the command.|
 |[[nut.command.parseArgs]]|Converts a string into a list of arguments for a command.|
-|[[nut.command.send]]|Runs a command for a player.|
+|[[nut.command.run]]|Runs a command for a player.|
