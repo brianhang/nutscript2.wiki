@@ -7,6 +7,7 @@
 * [[nut]]
  * [[nut.char]]
  * [[nut.chat]]
+ * [[nut.command]]
  * [[nut.currency]]
  * [[nut.data]]
  * [[nut.db]]
