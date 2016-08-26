@@ -17,6 +17,8 @@ This **shared** function runs the given command with the given arguments. If thi
 
 # Side Effects
 * The desired command is ran.
+* The [[CommandRan|Hooks-CommandRan]] hook is called if the command ran and succeeded.
+* The [[CommandFailed|Hooks-CommandFailed]] hook is called if the command ran and failed.
 
 # Errors
 * `command` is not a `string`
