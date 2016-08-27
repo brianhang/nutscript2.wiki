@@ -1,6 +1,6 @@
 # Description
 ```lua
-entity = nut.currency.spawn(position, amount)
+entity = nut.currency.spawn(position, amount, setAmountFuncName)
 ```
 This **server** function creates a money entity at the given position containing the given amount of money.
 
@@ -9,6 +9,7 @@ This **server** function creates a money entity at the given position containing
 |---|---|
 |`position`|A `Vector` for where the money entity will be.|
 |`amount`|A `number` for how much money the entity contains.|
+|`setAmountFuncName`|An _optional_ `string` that determines which function is called on the money entity to set its value. By default, this is `"SetAmount"`.|
 
 # Side Effects
 * An entity is created.
