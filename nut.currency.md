@@ -4,7 +4,7 @@ The currency system is used to allow characters to have money.
 # Fields
 |Name|Description|
 |---|---|
-|`entity`|The name of the entity to spawn for [[nut.current.spawn]].|
+|`entity`|The name of the entity to spawn for [[nut.curreny.spawn]]. By default, this is `"nut_money"`.|
 |`plural`|The plural name for the currency being used.|
 |`symbol`|The symbol for the currency.|
 |`singular`|The singular name for the currency being used.|
