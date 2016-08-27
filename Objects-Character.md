@@ -12,6 +12,7 @@ The `Character` object is used to keep roleplay information together for a playe
 |---|---|
 |[[Character:ban]]|Prevents a player from using a character for a given amount of time.|
 |[[Character:delete]]|Permanently removes the character from existence.|
+|[[Character:destroy]]|Removes a character from existence, but the character will still remain in the database.|
 |[[Character:getClass]]|Returns the character's class within a team.|
 |[[Character:getData]]|Returns a data value for the character.|
 |[[Character:getDesc]]|Returns the physical description of a player.|
