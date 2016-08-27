@@ -1,6 +1,6 @@
 # Description
 ```lua
-nut.char.delete(id, callback)
+nut.char.delete(id, callback, temporary)
 ```
 This **server** function deletes a character whose ID matches `id`. `callback` is called after the character has been deleted.
 
@@ -9,6 +9,7 @@ This **server** function deletes a character whose ID matches `id`. `callback` i
 |---|---|
 |`id`|A `number` that is the ID of the desired character.|
 |`callback`|An _optional_ `function` that runs once the character has been deleted. At this point there is no more access to the character.|
+|`temporary`|An _optional_ `boolean` on the server which causes the character to not be permanently deleted. This is useful for just destroying character objects.|
 
 # Side Effects
 * The character is deleted from the database.
