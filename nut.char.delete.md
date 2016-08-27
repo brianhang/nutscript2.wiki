@@ -9,7 +9,7 @@ This **server** function deletes a character whose ID matches `id`. `callback` i
 |---|---|
 |`id`|A `number` that is the ID of the desired character.|
 |`callback`|An _optional_ `function` that runs once the character has been deleted. At this point there is no more access to the character.|
-|`temporary`|An _optional_ `boolean` on the server which causes the character to not be permanently deleted. This is useful for just destroying character objects.|
+|`temporary`|An _optional_ `boolean` on the server which causes the character to not be permanently deleted. This is useful for just destroying [[Character|Objects-Character]] objects.|
 
 # Side Effects
 * The character is deleted from the database.
