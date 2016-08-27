@@ -17,6 +17,8 @@
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
 * [[DatabaseConnectionFailed|Hooks-DatabaseConnectionFailed]]
 * [[DoorBlasted|Hooks-DoorBlasted]]
+* [[MoneySpawned|Hooks-MoneySpawned]]
+* [[PlayerPickupMoney|Hooks-PlayerPickupMoney]]
 
 ## Client
 * [[ChatGetName|Hooks-ChatGetName]]
