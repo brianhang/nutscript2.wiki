@@ -5,6 +5,7 @@ The currency system is used to allow characters to have money.
 |Name|Description|
 |---|---|
 |`entity`|The name of the entity to spawn for [[nut.currency.spawn]]. By default, this is `"nut_money"`.|
+|`model`|A `string` containing the model for money entities. By default, this is `"models/props_lab/box01a.mdl"`.|
 |`plural`|The plural name for the currency being used.|
 |`symbol`|The symbol for the currency.|
 |`singular`|The singular name for the currency being used.|
