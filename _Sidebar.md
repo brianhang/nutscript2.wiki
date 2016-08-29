@@ -16,6 +16,9 @@
  * [[nut.plugin]]
  * [[nut.util]]
 * [[Classes|nut#classes]]
+ * [[Character|Objects-Character]]
+ * [[Item|Objects-Item]]
+ * [[Inventory|Objects-Inventory]]
 * [[Hooks]]
 
 **Community**
