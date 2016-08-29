@@ -4,5 +4,5 @@ This structure is a `table` containing information about a plugin component. Plu
 # Fields
 |Name|Description|
 |---|---|
-|`onInclude`|A `function` that is called when files for the component should be included. The first parameter is a `table` containing the plugin that is loading. The second parameter is a `string` for where the plugin is located.|
+|`onInclude`|A `function` that is called when files for the component should be included. The first parameter is a `table` containing the plugin that is loading. The second parameter is a `string` for where the plugin is located. Note that the "plugin" may also be the gamemode itself.|
 |`onLoaded`|A `function` that is called after all other plugin components have included their files. The only parameter is a `table` containing the plugin that is loading.|
