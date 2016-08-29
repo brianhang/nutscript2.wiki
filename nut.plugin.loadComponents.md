@@ -1,13 +1,14 @@
 # Description
 ```lua
-nut.plugin.loadComponents(plugin)
+nut.plugin.loadComponents(plugin, path)
 ```
 This **shared** function loads any added components for the given plugin.
 
 # Parameters
 |Name|Description|
 |---|---|
-|`plugin`|The table containing plugin information.|
+|`plugin`|The `table` containing plugin information.|
+|`path`|A `string` containing where the plugin is located. By default, this uses the `plugin.path` value.|
 
 # Side Effects
 * The state of the gamemode may change depending on what loading a component does.
