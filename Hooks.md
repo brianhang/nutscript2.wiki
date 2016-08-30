@@ -17,6 +17,8 @@
 * [[DatabaseConnected|Hooks-DatabaseConnected]]
 * [[DatabaseConnectionFailed|Hooks-DatabaseConnectionFailed]]
 * [[DoorBlasted|Hooks-DoorBlasted]]
+* [[InventoryCreated|Hooks-InventoryCreated]]
+* [[InventoryRestored|Hooks-InventoryRestored]]
 * [[MoneySpawned|Hooks-MoneySpawned]]
 * [[PlayerPickupMoney|Hooks-PlayerPickupMoney]]
 
