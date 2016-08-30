@@ -11,7 +11,6 @@ The fields for this object is dependent on the implementation being used.
 |[[Inventory:delete]]|Deletes an inventory from existence.|
 |[[Inventory:getOwner]]|Returns the ID of the character that owns this inventory.|
 |[[Inventory:remove]]|Removes an item to the inventory.|
-|[[Inventory:setOwner]]|Sets which character owns this inventory.|
 |[[Inventory:sync]]|Synchronizes which items the inventory contains to client(s).|
 
 # Notes
