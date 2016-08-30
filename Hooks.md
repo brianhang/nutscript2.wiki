@@ -20,6 +20,7 @@
 * [[InventoryCreated|Hooks-InventoryCreated]]
 * [[InventoryLoaded|Hooks-InventoryLoaded]]
 * [[InventoryRestored|Hooks-InventoryRestored]]
+* [[InventorySave|Hooks-InventorySave]]
 * [[MoneySpawned|Hooks-MoneySpawned]]
 * [[PlayerPickupMoney|Hooks-PlayerPickupMoney]]
 
