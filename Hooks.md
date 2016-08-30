@@ -42,6 +42,7 @@
 * [[DataSet|Hooks-DataSet]]
 * [[IsChatRecipient|Hooks-IsChatRecipient]]
 * [[ItemRegistered|Hooks-ItemRegistered]]
+* [[InventoryInstanced|Hooks-InventoryInstanced]]
 * [[PluginDisabled|Hooks-PluginDisabled]]
 * [[PluginInitialized|Hooks-PluginInitialized]]
 * [[PluginLoaded|Hooks-PluginLoaded]]
