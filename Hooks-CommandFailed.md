@@ -2,7 +2,7 @@
 ```lua
 CommandFailed(client, command, arguments, reason)
 ```
-This **server** hook is called after a player has ran a command which failed to run properly.
+This **server** hook is called after a player has ran a command (that was set up with [[nut.command.add]]) which failed to run properly.
 
 # Parameters
 |Name|Description|
