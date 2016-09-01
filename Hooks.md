@@ -2,7 +2,6 @@
 ## Server
 * [[CharacterAdjustInfo|Hooks-CharacterAdjustInfo]]
 * [[CharacterBanned|Hooks-CharacterBanned]]
-* [[CharacterClassChanged|Hooks-CharacterClassChanged]]
 * [[CharacterCreated|Hooks-CharacterCreated]]
 * [[CharacterKicked|Hooks-CharacterKicked]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
