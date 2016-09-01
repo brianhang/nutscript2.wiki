@@ -2,7 +2,7 @@
 ```lua
 CommandRan(client, command, arguments)
 ```
-This **server** hook is called after a player has successfully ran a command that was set up with [[nut.command.register]].
+This **server** hook is called after a player has successfully ran a command that was set up with [[nut.command.add]].
 
 # Parameters
 |Name|Description|
