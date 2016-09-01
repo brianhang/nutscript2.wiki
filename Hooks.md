@@ -30,7 +30,6 @@
 * [[ShouldChatTick|Hooks-ShouldChatTick]]
 
 ## Shared
-* [[CharacterClassChanged|Hooks-CharacterClassChanged]]
 * [[CharacterDataChanged|Hooks-CharacterDataChanged]]
 * [[CharacterDeleted|Hooks-CharacterDeleted]]
 * [[CharacterLoaded|Hooks-CharacterLoaded]]
