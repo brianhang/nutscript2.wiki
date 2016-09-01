@@ -7,7 +7,7 @@ This **shared** hook is called after a temporary character variable has been set
 # Parameters
 |Name|Description|
 |---|---|
-|`character|The [[Character|Objects-Character]] that was affected.|
+|`character`|The [[Character|Objects-Character]] that was affected.|
 |`key`|The `string` identifier for the variable.|
 |`oldValue`|The previous value for the temporary variable.|
 |`newValue`|The new value for the temporary variable.|
