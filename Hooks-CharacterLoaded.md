@@ -2,7 +2,7 @@
 ```lua
 CharacterLoaded(character)
 ```
-This **shared** hook is called after a character is loaded from the database.
+This **server** hook is called after a character is loaded from the database.
 
 # Parameters
 |Name|Description|
