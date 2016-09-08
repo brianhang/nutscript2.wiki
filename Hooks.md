@@ -4,6 +4,7 @@
 * [[CharacterBanned|Hooks-CharacterBanned]]
 * [[CharacterCreated|Hooks-CharacterCreated]]
 * [[CharacterKicked|Hooks-CharacterKicked]]
+* [[CharacterLoaded|Hooks-CharacterLoaded]]
 * [[CharacterPreCreate|Hooks-CharacterPreCreate]]
 * [[CharacterSave|Hooks-CharacterSave]]
 * [[CharacterSetup|Hooks-CharacterSetup]]
@@ -32,7 +33,6 @@
 ## Shared
 * [[CharacterDataChanged|Hooks-CharacterDataChanged]]
 * [[CharacterDeleted|Hooks-CharacterDeleted]]
-* [[CharacterLoaded|Hooks-CharacterLoaded]]
 * [[CharacterTempVarChanged|Hooks-CharacterTempVarChanged]]
 * [[CharacterValidateInfo|Hooks-CharacterValidateInfo]]
 * [[CharacterVarChanged|Hooks-CharacterVarChanged]]
