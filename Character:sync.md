@@ -1,6 +1,6 @@
 # Description
 ```lua
-Character:sync(recipient, allowPrivate)
+Character:sync(recipient, ignorePrivacy)
 ```
 This **server** function networks the character's information to `recipient`. Note that certain variables may not be sent. This is determined by the character variables themselves.
 
