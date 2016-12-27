@@ -19,10 +19,12 @@ The `Character` object is used to keep roleplay information together for a playe
 |[[Character:getID]]|Returns the numeric ID for this character.|
 |[[Character:getInv]]|Returns an [[Inventory|Objects-Inventory]] object that belongs to the character.|
 |[[Character:getModel]]|Returns the model of a character.|
+|[[Character:getMoney]]|Returns the amount of money a player has.|
 |[[Character:getName]]|Returns the character's name.|
 |[[Character:getPlayer]]|Returns the `Player` that owns the character.|
 |[[Character:getTeam]]|Returns which team the character belongs to.|
 |[[Character:getVar]]|Returns a temporary variable for the character.|
+|[[Character:giveMoney]]|Gives a character a certain amount of money.|
 |[[Character:kick]]|"Ejects" a player from this character.|
 |[[Character:save]]|Saves the character data to the database.|
 |[[Character:setClass]]|Sets the character's class within a team.|
@@ -30,12 +32,14 @@ The `Character` object is used to keep roleplay information together for a playe
 |[[Character:setDesc]]|Sets the character's physical description.|
 |[[Character:setInv]]|Sets the [[Inventory|Objects-Inventory]] object that the character owns.|
 |[[Character:setModel]]|Sets the character's player model.|
+|[[Character:setMoney]]|Sets how much money a player has.|
 |[[Character:setName]]|Sets the name of the character.|
 |[[Character:setOwner]]|Sets which player owns this character.|
 |[[Character:setTeam]]|Sets the character's team.|
 |[[Character:setup]]|Sets up the player's appear to reflect the character's.|
 |[[Character:setVar]]|Sets a temporary variable for the character.|
 |[[Character:sync]]|Networks the character information to client(s).|
+|[[Character:takeMoney]]|Removes some money from a character.|
 |[[Character:unban]]|Removes the banned status of the character.|
 
 # Notes
