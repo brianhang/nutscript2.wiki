@@ -14,6 +14,7 @@ This library is a collection of useful functions that are not provided with Garr
 |[[nut.util.include]]|Includes a file with handling of the state done for you.|
 |[[nut.util.includeDir]]|Includes all files within a directory using [[nut.util.include]].|
 |[[nut.util.stringMatches]]|Returns whether or not two strings match.|
+|[[nut.util.toBool]]|Converts arbitrary values into a boolean equivalent.|
 |[[nut.util.wrapText]]|Wraps text so it does not pass a certain width.|
 
 # Extensions
