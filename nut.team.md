@@ -1,6 +1,8 @@
 # Description
 Team (or factions, jobs, etc...) are an essential part of a roleplay gamemode. NutScript provides an easy way to set up jobs and several functions that make using jobs easier with the job library.
 
+By default, teams are loaded in the `teams` folder within a gamemode.
+
 # Fields
 |Name|Description|
 |---|---|
@@ -21,3 +23,13 @@ Team (or factions, jobs, etc...) are an essential part of a roleplay gamemode. N
 |[[Character:getTeam]]|Returns which team the player belongs to.|
 |[[Character:setClass]]|Sets a character's class within a team.|
 |[[Character:getClass]]|Returns the team class that a character belongs to.|
+
+# Example
+```lua
+-- This is in a file called sh_police.lua located in a gamemode's teams folder.
+TEAM_POLICE = 2
+
+TEAM.id = TEAM_POLICE
+TEAM.name = "Police Officer"
+TEAM.color = Color(50, 50, 255)
+```
