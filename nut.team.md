@@ -26,6 +26,7 @@ By default, teams are loaded in the `teams` folder within a gamemode.
 
 # Example
 ```lua
+-- This example sets up a police team.
 -- This is in a file called sh_police.lua located in a gamemode's teams folder.
 TEAM_POLICE = 2
 
