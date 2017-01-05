@@ -88,4 +88,9 @@ CLASS.team = TEAM_POLICE
 
 -- Give the chief extra armor.
 CLASS.armor = 100
+
+-- Custom chief model.
+CLASS.models = {
+    "models/Combine_Super_Soldier.mdl"
+}
 ```
