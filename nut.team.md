@@ -51,7 +51,8 @@ TEAM.armor = 50
 -- A list of models for the team. If an item in the list is a table, the first
 -- element should be the model, the second should be the skin, and the third (optional)
 -- should be a string to set the bodygroups to where the nth character in the string
--- sets the nth bodygroup to that character value (see http://wiki.garrysmod.com/page/Entity/SetBodyGroups).
+-- sets the nth bodygroup to that character value
+-- (see http://wiki.garrysmod.com/page/Entity/SetBodyGroups).
 TEAM.models = {
     "models/player/police.mdl",
     "models/player/police_fem.mdl"
