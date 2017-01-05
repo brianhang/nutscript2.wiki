@@ -19,6 +19,11 @@ If the player is in a class that belongs to the team corresponding to `teamID`, 
 * `client` is not a `Player`
 * `teamID` is not a `number`
 
+# Returns
+|Name|Description|
+|---|---|
+|`success`|`true` if the team is valid, `false` otherwise.|
+
 # Example
 ```lua
 -- Sets up a player with police gear when the bepolice command is ran.
