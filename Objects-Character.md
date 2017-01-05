@@ -25,6 +25,7 @@ The `Character` object is used to keep roleplay information together for a playe
 |[[Character:getTeam]]|Returns which team the character belongs to.|
 |[[Character:getVar]]|Returns a temporary variable for the character.|
 |[[Character:giveMoney]]|Gives a character a certain amount of money.|
+|[[Character:hasMoney]]|Returns whether or not a player has the specified amount of money.|
 |[[Character:kick]]|"Ejects" a player from this character.|
 |[[Character:save]]|Saves the character data to the database.|
 |[[Character:setClass]]|Sets the character's class within a team.|
