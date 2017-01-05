@@ -22,6 +22,8 @@ This **server** function sets up the loadout for `client` with the loadout for t
 -- Sets up a player with police gear when the bepolice command is ran.
 -- Assumes TEAM_POLICE is set up earlier.
 concommand.Add("bepolice", function(client)
-    nut.team.loadout(client, TEAM_POLICE)
+    if (nut.team.loadout(client, TEAM_POLICE)) then
+        client:ChatPrint("Welcome to the force!")
+    end
 end)
 ```
