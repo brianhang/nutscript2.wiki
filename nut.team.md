@@ -1,5 +1,5 @@
 # Description
-Team (or factions, jobs, etc...) are an essential part of a roleplay gamemode. NutScript provides an easy way to set up jobs and several functions that make using jobs easier with the job library.
+Team (or factions, jobs, etc...) are an essential part of a roleplay gamemode. NutScript provides an easy way to set up jobs and several functions that make using jobs easier with the job library. See the example for all the possible team variables. Note that the only required variables are `TEAM.id`, `TEAM.name`, and `TEAM.color`.
 
 By default, teams are loaded in the `teams` folder within a gamemode.
 
@@ -30,7 +30,41 @@ By default, teams are loaded in the `teams` folder within a gamemode.
 -- This is in a file called sh_police.lua located in a gamemode's teams folder.
 TEAM_POLICE = 2
 
+-- A numeric ID for the team.
 TEAM.id = TEAM_POLICE
+
+-- A string containing the name of the team.
 TEAM.name = "Police Officer"
+
+-- A color for the team.
 TEAM.color = Color(50, 50, 255)
+
+-- A table containing strings of weapons to give to the player on loadout.
+TEAM.loadout = {"weapon_pistol", "weapon_rpg"}
+
+-- The health to set the members of the team to when they spawn.
+TEAM.health = 125
+
+-- Armor to set the members of the team to when they spawn.
+TEAM.armor = 50
+
+-- A list of models for the team. If an item in the list is a table, the first
+-- element should be the model, the second should be the skin, and the third (optional)
+-- should be a string to set the bodygroups to where the nth character in the string
+-- sets the nth bodygroup to that character value (see http://wiki.garrysmod.com/page/Entity/SetBodyGroups).
+TEAM.models = {
+    "models/player/police.mdl",
+    "models/player/police_fem.mdl"
+}
+
+-- What to set the run speed to for the members of this team.
+TEAM.runSpeed = 200
+
+-- What to set the walk speed to for the members of this team.
+TEAM.walkSpeed = 125
+
+-- A function that gets called when a team member's loadout is done.
+function TEAM:onLoadout(client)
+    client:EmitSound("npc/metropolice/vo/ten8standingby.wav")
+end
 ```
