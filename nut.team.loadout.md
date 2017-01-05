@@ -4,6 +4,8 @@ success = nut.team.loadout(client, teamID)
 ```
 This **server** function sets up the loadout for `client` with the loadout for the team corresponding to `teamID`. If `teamID` is not a valid team, then the function returns `false` to indicate failure.
 
+If the player is in a class that belongs to the team corresponding to `teamID`, then the class variables override the team variables.
+
 # Parameters
 |Name|Description|
 |---|---|
