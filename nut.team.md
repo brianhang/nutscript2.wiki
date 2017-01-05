@@ -1,7 +1,11 @@
 # Description
 Team (or factions, jobs, etc...) are an essential part of a roleplay gamemode. NutScript provides an easy way to set up jobs and several functions that make using jobs easier with the job library. See the example for all the possible team variables. Note that the only required variables are `TEAM.id`, `TEAM.name`, and `TEAM.color`.
 
-By default, teams are loaded in the `teams` folder within a gamemode.
+Classes are like teams within teams. Classes need to specify a `CLASS.id`, `CLASS.name`, and `CLASS.team`. Classes have the same extra variables as teams (e.g. health, armor, speed, etc...) as shown in the example below.
+
+By default, teams are loaded in the `teams` folder within a gamemode and classes are loaded in the `classes` folder. When loading teams, a `TEAM` global `table` is created to store team information in. When loading classes, a `CLASS` global `table` is created to store class information in.
+
+Note that teams are loaded before classes.
 
 # Fields
 |Name|Description|
@@ -72,4 +76,16 @@ TEAM.walkSpeed = 125
 function TEAM:onLoadout(client)
     client:EmitSound("npc/metropolice/vo/ten8standingby.wav")
 end
+```
+
+```lua
+-- This example sets up a class within the police team.
+CLASS_POLICE_CHIEF = 1
+
+CLASS.id = CLASS_POLICE_CHIEF
+CLASS.name = "Police Chief"
+CLASS.team = TEAM_POLICE
+
+-- Give the chief extra armor.
+CLASS.armor = 100
 ```
