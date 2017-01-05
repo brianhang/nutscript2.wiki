@@ -15,6 +15,7 @@ By default, teams are loaded in the `teams` folder within a gamemode.
 |[[nut.team.load]]|Loads a team from a given path to a file.|
 |[[nut.team.loadClass]]|Loads a class for a team from a file.|
 |[[nut.team.loadFromDir]]|Loads all teams and classes within the specified directories.|
+|[[nut.team.loadout]]|Sets up the loadout for a team member.|
 
 # Extensions
 |Name|Description|
