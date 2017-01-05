@@ -46,6 +46,9 @@ TEAM.loadout = {"weapon_pistol", "weapon_rpg"}
 -- The health to set the members of the team to when they spawn.
 TEAM.health = 125
 
+-- The maximum health for members of this team.
+TEAM.maxHealth = 150
+
 -- Armor to set the members of the team to when they spawn.
 TEAM.armor = 50
 
