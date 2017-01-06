@@ -14,8 +14,8 @@ This **server** function loads the items and data from the database for an inven
 * An inventory is restored from the database
 * Items in the inventory are restored from the database
 * `nut.item.instances` and `nut.item.inventories` are modified
-* The [[Hooks-InventoryRestored|InventoryRestored]] hook is called after the inventory instance is first made
-* The [[Hooks-InventoryLoaded|InventoryLoaded]] hook is called after the inventory has been completely restored
+* The [[InventoryRestored|Hooks-InventoryRestored]] hook is called after the inventory instance is first made
+* The [[InventoryLoaded|Hooks-InventoryLoaded]] hook is called after the inventory has been completely restored
 
 # Errors
 * `id` is not a `number`
