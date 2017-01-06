@@ -4,7 +4,9 @@ This library provides functions to load items and empty implementations for inve
 # Fields
 |Name|Description|
 |---|---|
-|`list`|Returns a list of all item types.|
+|`list`|A list of all item types.|
+|`abstract`|A list of all item types that do not have a complete definition. These items are used as templates for creating other items.|
+|`inventories`|A list of all loaded inventory instances.|
 
 # Functions
 |Name|Description|
