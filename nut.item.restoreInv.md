@@ -1,6 +1,6 @@
 # Description
 ```lua
-nut.item.createInv(id, callback)
+nut.item.restoreInv(id, callback)
 ```
 This **server** function loads the items and data from the database for an inventory with the ID of `id` and creates an instance from the loaded data.
 
