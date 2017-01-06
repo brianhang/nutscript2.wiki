@@ -9,9 +9,13 @@ This library provides functions to load items and empty implementations for inve
 # Functions
 |Name|Description|
 |---|---|
+|[[nut.item.createInv]]|Inserts an inventory in the database and creates an instance of it.|
 |[[nut.item.load]]|Loads an item from a given file.|
 |[[nut.item.loadFromDir]]|Loads all items within a directory.|
+|[[nut.item.newInv]]|Creates an instance of an inventory with a given ID and owner.|
 |[[nut.item.register]]|Adds a `table` to the list of available items.|
+|[[nut.item.restoreInv]]|Loads an inventory from the database into an inventory instance from a given ID.|
+|[[nut.item.restoreInvFromOwner|Loads an inventory/inventories from the database into instance(s) from a given owner.|
 
 # Extensions
 |Name|Description|
